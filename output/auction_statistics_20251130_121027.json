@@ -1,0 +1,35 @@
+{
+  "generated_at": "2025-11-30T12:10:27.364200",
+  "price_statistics": {
+    "total_vehicles": 0,
+    "vehicles_with_price": 0,
+    "total_amount": 0,
+    "avg_price": 0,
+    "median_price": 0,
+    "min_price": Infinity,
+    "max_price": 0,
+    "price_ranges": {},
+    "by_vehicle_type": {}
+  },
+  "competition_analysis": {
+    "total_with_bids": 0,
+    "total_bid_count": 0,
+    "avg_competition": 0,
+    "high_competition": [],
+    "low_competition": [],
+    "by_price_range": {}
+  },
+  "organization_analysis": {
+    "by_type": {},
+    "top_volume": [],
+    "avg_price_by_org": []
+  },
+  "opportunities": [],
+  "analysis_date": "2025-11-30T12:10:27.364219",
+  "pipeline_version": "1.0",
+  "data_source": {
+    "scraping_date": "2025-11-30T12:10:27.358075",
+    "total_organizations": 132,
+    "total_vehicles": 1018
+  }
+}

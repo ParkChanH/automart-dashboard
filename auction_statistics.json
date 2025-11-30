@@ -1,0 +1,491 @@
+{
+  "generated_at": "2025-11-30T11:15:32.606115",
+  "price_statistics": {
+    "total_vehicles": 1338,
+    "vehicles_with_price": 1325,
+    "total_amount": 42751559000,
+    "avg_price": 32265327.547169812,
+    "median_price": 22915000,
+    "min_price": 700000,
+    "max_price": 185150000,
+    "price_ranges": {
+      "500만원~1000만원": 198,
+      "2000만원 이상": 697,
+      "1000만원~2000만원": 177,
+      "300만원~500만원": 157,
+      "100만원~300만원": 92,
+      "100만원 미만": 4
+    },
+    "by_vehicle_type": {
+      "수입차(고급)": {
+        "count": 586,
+        "total": 27771160000,
+        "avg": 47391058.02047782
+      },
+      "국산 SUV/RV": {
+        "count": 70,
+        "total": 1281186000,
+        "avg": 18302657.14285714
+      },
+      "국산 일반": {
+        "count": 538,
+        "total": 11824865000,
+        "avg": 21979302.973977696
+      },
+      "수입차(일반)": {
+        "count": 20,
+        "total": 142010000,
+        "avg": 7100500.0
+      },
+      "국산 경/소형": {
+        "count": 23,
+        "total": 74041000,
+        "avg": 3219173.913043478
+      },
+      "화물/상용": {
+        "count": 17,
+        "total": 147813000,
+        "avg": 8694882.352941176
+      },
+      "국산 대형/중형": {
+        "count": 71,
+        "total": 1510484000,
+        "avg": 21274422.53521127
+      }
+    }
+  },
+  "competition_analysis": {
+    "total_with_bids": 82,
+    "total_bid_count": 1575,
+    "avg_competition": 19.20731707317073,
+    "high_competition": [
+      {
+        "name": "그랜저(GRANDEUR)",
+        "license": "22보8121",
+        "price": 10900000,
+        "bids": 100,
+        "org": "전라남도",
+        "mileage": 102900,
+        "model_year": 2017
+      },
+      {
+        "name": "제네시스(GENESIS)",
+        "license": "51루8024",
+        "price": 6867000,
+        "bids": 95,
+        "org": "전라남도",
+        "mileage": 145628,
+        "model_year": 2014
+      },
+      {
+        "name": "카니발",
+        "license": "281두2914",
+        "price": 6800000,
+        "bids": 86,
+        "org": "한국도로공사",
+        "mileage": 254980,
+        "model_year": 2016
+      },
+      {
+        "name": "모닝",
+        "license": "172모2337",
+        "price": 2345000,
+        "bids": 56,
+        "org": "한국도로공사",
+        "mileage": 200218,
+        "model_year": 2015
+      },
+      {
+        "name": "Mercedes-Benz E220 d 4MATIC",
+        "license": "135저7032",
+        "price": 31780000,
+        "bids": 55,
+        "org": "대전광역시",
+        "mileage": 67701,
+        "model_year": 2021
+      },
+      {
+        "name": "S350 BlueTEC",
+        "license": "37가0983",
+        "price": 11852000,
+        "bids": 43,
+        "org": "서울특별시",
+        "mileage": 182470,
+        "model_year": 2015
+      },
+      {
+        "name": "싼타페(SANTAFE)",
+        "license": "14누7827",
+        "price": 6720000,
+        "bids": 43,
+        "org": "전라남도",
+        "mileage": 195378,
+        "model_year": 2014
+      },
+      {
+        "name": "투싼(TUCSON)",
+        "license": "50버2943",
+        "price": 12110000,
+        "bids": 36,
+        "org": "강원도",
+        "mileage": 120553,
+        "model_year": 2019
+      },
+      {
+        "name": "CLIO",
+        "license": "61부6819",
+        "price": 5390000,
+        "bids": 35,
+        "org": "경기도",
+        "mileage": 91718,
+        "model_year": 2019
+      },
+      {
+        "name": "티볼리",
+        "license": "396루5002",
+        "price": 4300000,
+        "bids": 35,
+        "org": "광주광역시",
+        "mileage": 111192,
+        "model_year": 2018
+      }
+    ],
+    "low_competition": [
+      {
+        "name": "봉고Ⅲ 1톤",
+        "license": "87라1979",
+        "price": 1019000,
+        "bids": 5,
+        "org": "인천광역시(미반환)",
+        "mileage": 0,
+        "model_year": 2005
+      },
+      {
+        "name": "오피러스",
+        "license": "68로4352",
+        "price": 900000,
+        "bids": 5,
+        "org": "한국도로공사",
+        "mileage": 466834,
+        "model_year": 2007
+      },
+      {
+        "name": "프라이드",
+        "license": "59수3428",
+        "price": 1200000,
+        "bids": 5,
+        "org": "인천광역시(미반환)",
+        "mileage": 0,
+        "model_year": 2010
+      },
+      {
+        "name": "S500L 4Matic",
+        "license": "10무6613",
+        "price": 2000000,
+        "bids": 5,
+        "org": "경기도",
+        "mileage": 351506,
+        "model_year": 2007
+      },
+      {
+        "name": "그랜저(GRANDEUR)",
+        "license": "03거4085",
+        "price": 1019000,
+        "bids": 4,
+        "org": "경상남도",
+        "mileage": 0,
+        "model_year": 2006
+      },
+      {
+        "name": "포터Ⅱ",
+        "license": "84두2224",
+        "price": 1319000,
+        "bids": 4,
+        "org": "인천광역시(미반환)",
+        "mileage": 0,
+        "model_year": 2006
+      },
+      {
+        "name": "포터Ⅱ냉동탑차 (PORTER Ⅱ)",
+        "license": "81두6883",
+        "price": 9569000,
+        "bids": 3,
+        "org": "경기도",
+        "mileage": 222488,
+        "model_year": 2019
+      },
+      {
+        "name": "선진40FT평판트레일러",
+        "license": "87너1450",
+        "price": 1401000,
+        "bids": 3,
+        "org": "방치차량",
+        "mileage": 0,
+        "model_year": 2014
+      },
+      {
+        "name": "HJ125T-27",
+        "license": "부산영도바9409",
+        "price": 1750000,
+        "bids": 3,
+        "org": "압수(경찰청)",
+        "mileage": 1815,
+        "model_year": 2025
+      },
+      {
+        "name": "BMW 730d xDrive",
+        "license": "34우3666",
+        "price": 6373000,
+        "bids": 3,
+        "org": "전라남도",
+        "mileage": 292446,
+        "model_year": 2014
+      }
+    ],
+    "by_price_range": {
+      "500만원~1000만원": {
+        "count": 20,
+        "total_bids": 491,
+        "avg": 24.55
+      },
+      "1000만원~2000만원": {
+        "count": 10,
+        "total_bids": 332,
+        "avg": 33.2
+      },
+      "500만원 미만": {
+        "count": 47,
+        "total_bids": 618,
+        "avg": 13.148936170212766
+      },
+      "2000만원 이상": {
+        "count": 5,
+        "total_bids": 134,
+        "avg": 26.8
+      }
+    }
+  },
+  "organization_analysis": {
+    "by_type": {
+      "검찰청/경찰청": {
+        "count": 7,
+        "vehicles": 8,
+        "avg_price": 6476375.0,
+        "total_price": 51811000
+      },
+      "금융기관": {
+        "count": 62,
+        "vehicles": 880,
+        "avg_price": 45847209.09090909,
+        "total_price": 40345544000
+      },
+      "회원사": {
+        "count": 10,
+        "vehicles": 360,
+        "avg_price": 5021888.888888889,
+        "total_price": 1807880000
+      },
+      "관공서공매(세무)": {
+        "count": 23,
+        "vehicles": 51,
+        "avg_price": 8891980.392156864,
+        "total_price": 453491000
+      },
+      "개인": {
+        "count": 3,
+        "vehicles": 3,
+        "avg_price": 8510000.0,
+        "total_price": 25530000
+      },
+      "공공기관": {
+        "count": 2,
+        "vehicles": 6,
+        "avg_price": 4164166.6666666665,
+        "total_price": 24985000
+      },
+      "장기미반환": {
+        "count": 2,
+        "vehicles": 23,
+        "avg_price": 996391.304347826,
+        "total_price": 22917000
+      },
+      "방치": {
+        "count": 1,
+        "vehicles": 1,
+        "avg_price": 1401000.0,
+        "total_price": 1401000
+      },
+      "관공서공매(세외)": {
+        "count": 1,
+        "vehicles": 6,
+        "avg_price": 3000000.0,
+        "total_price": 18000000
+      }
+    },
+    "top_volume": [
+      {
+        "name": "BMW파이낸셜",
+        "sub": "BMW파이낸셜",
+        "type": "금융기관",
+        "vehicles": 53,
+        "avg_price": 50222037.73584906,
+        "total_price": 2661768000
+      },
+      {
+        "name": "BMW파이낸셜",
+        "sub": "BMW파이낸셜",
+        "type": "금융기관",
+        "vehicles": 53,
+        "avg_price": 50222037.73584906,
+        "total_price": 2661768000
+      },
+      {
+        "name": "BMW파이낸셜",
+        "sub": "BMW파이낸셜",
+        "type": "금융기관",
+        "vehicles": 53,
+        "avg_price": 50222037.73584906,
+        "total_price": 2661768000
+      },
+      {
+        "name": "BMW파이낸셜",
+        "sub": "BMW파이낸셜",
+        "type": "금융기관",
+        "vehicles": 53,
+        "avg_price": 50222037.73584906,
+        "total_price": 2661768000
+      },
+      {
+        "name": "BMW파이낸셜",
+        "sub": "BMW파이낸셜",
+        "type": "금융기관",
+        "vehicles": 53,
+        "avg_price": 50222037.73584906,
+        "total_price": 2661768000
+      },
+      {
+        "name": "BMW파이낸셜",
+        "sub": "BMW파이낸셜",
+        "type": "금융기관",
+        "vehicles": 53,
+        "avg_price": 50222037.73584906,
+        "total_price": 2661768000
+      },
+      {
+        "name": "BMW파이낸셜",
+        "sub": "BMW파이낸셜",
+        "type": "금융기관",
+        "vehicles": 53,
+        "avg_price": 50222037.73584906,
+        "total_price": 2661768000
+      },
+      {
+        "name": "BMW파이낸셜",
+        "sub": "BMW파이낸셜",
+        "type": "금융기관",
+        "vehicles": 53,
+        "avg_price": 50222037.73584906,
+        "total_price": 2661768000
+      },
+      {
+        "name": "BMW파이낸셜",
+        "sub": "BMW파이낸셜",
+        "type": "금융기관",
+        "vehicles": 53,
+        "avg_price": 50222037.73584906,
+        "total_price": 2661768000
+      },
+      {
+        "name": "BMW파이낸셜",
+        "sub": "BMW파이낸셜",
+        "type": "금융기관",
+        "vehicles": 53,
+        "avg_price": 50222037.73584906,
+        "total_price": 2661768000
+      }
+    ],
+    "avg_price_by_org": [
+      {
+        "name": "메르세데스-벤츠 파이낸셜 서비스 코리아(주)",
+        "sub": "메르세데스-벤츠 파이낸셜 서비스 코리아(주)",
+        "type": "금융기관",
+        "vehicles": 2,
+        "avg_price": 115235000.0,
+        "total_price": 230470000
+      },
+      {
+        "name": "메르세데스-벤츠 파이낸셜 서비스 코리아(주)",
+        "sub": "메르세데스-벤츠 파이낸셜 서비스 코리아(주)",
+        "type": "금융기관",
+        "vehicles": 2,
+        "avg_price": 115235000.0,
+        "total_price": 230470000
+      },
+      {
+        "name": "메르세데스-벤츠 파이낸셜 서비스 코리아(주)",
+        "sub": "메르세데스-벤츠 파이낸셜 서비스 코리아(주)",
+        "type": "금융기관",
+        "vehicles": 2,
+        "avg_price": 115235000.0,
+        "total_price": 230470000
+      },
+      {
+        "name": "메르세데스-벤츠 파이낸셜 서비스 코리아(주)",
+        "sub": "메르세데스-벤츠 파이낸셜 서비스 코리아(주)",
+        "type": "금융기관",
+        "vehicles": 2,
+        "avg_price": 115235000.0,
+        "total_price": 230470000
+      },
+      {
+        "name": "메르세데스-벤츠 파이낸셜 서비스 코리아(주)",
+        "sub": "메르세데스-벤츠 파이낸셜 서비스 코리아(주)",
+        "type": "금융기관",
+        "vehicles": 2,
+        "avg_price": 115235000.0,
+        "total_price": 230470000
+      },
+      {
+        "name": "메르세데스-벤츠 파이낸셜 서비스 코리아(주)",
+        "sub": "메르세데스-벤츠 파이낸셜 서비스 코리아(주)",
+        "type": "금융기관",
+        "vehicles": 2,
+        "avg_price": 115235000.0,
+        "total_price": 230470000
+      },
+      {
+        "name": "메르세데스-벤츠 파이낸셜 서비스 코리아(주)",
+        "sub": "메르세데스-벤츠 파이낸셜 서비스 코리아(주)",
+        "type": "금융기관",
+        "vehicles": 2,
+        "avg_price": 115235000.0,
+        "total_price": 230470000
+      },
+      {
+        "name": "포르쉐파이낸셜서비스코리아",
+        "sub": "포르쉐파이낸셜서비스코리아(주)",
+        "type": "금융기관",
+        "vehicles": 2,
+        "avg_price": 106129500.0,
+        "total_price": 212259000
+      },
+      {
+        "name": "포르쉐파이낸셜서비스코리아",
+        "sub": "포르쉐파이낸셜서비스코리아(주)",
+        "type": "금융기관",
+        "vehicles": 2,
+        "avg_price": 106129500.0,
+        "total_price": 212259000
+      },
+      {
+        "name": "메르세데스-벤츠 파이낸셜 서비스 코리아(주)",
+        "sub": "메르세데스-벤츠 파이낸셜 서비스 코리아(주)",
+        "type": "금융기관",
+        "vehicles": 1,
+        "avg_price": 72700000.0,
+        "total_price": 72700000
+      }
+    ]
+  },
+  "opportunities": []
+}

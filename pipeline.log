@@ -1,0 +1,225 @@
+2025-11-30 12:06:59,573 - INFO - Cache expired or not found for key: analysis_2025-11-30_05311655
+2025-11-30 12:06:59,573 - INFO - Starting data analysis...
+2025-11-30 12:06:59,576 - ERROR - Analysis failed: module 'analyze_auction' has no attribute 'generate_comprehensive_report'
+2025-11-30 12:06:59,576 - ERROR - Pipeline failed: module 'analyze_auction' has no attribute 'generate_comprehensive_report'
+2025-11-30 12:07:17,997 - INFO - Cache expired or not found for key: analysis_2025-11-30_05311655
+2025-11-30 12:07:17,997 - INFO - Starting data analysis...
+2025-11-30 12:07:18,002 - INFO - Cache saved for key: analysis_2025-11-30_05311655
+2025-11-30 12:07:18,002 - INFO - Analysis completed. Stats saved to output/auction_statistics_20251130_120718.json
+2025-11-30 12:07:18,003 - INFO - Statistics analysis completed
+2025-11-30 12:07:23,226 - INFO - ==================================================
+2025-11-30 12:07:23,226 - INFO - Starting Auction Pipeline
+2025-11-30 12:07:23,226 - INFO - ==================================================
+2025-11-30 12:07:23,226 - INFO - Cache expired or not found for key: scraping_2025-11-30
+2025-11-30 12:07:23,226 - INFO - Starting web scraping...
+2025-11-30 12:07:23,459 - ERROR - Scraping failed: 'AuctionScraper' object has no attribute 'scrape_all_organizations'
+2025-11-30 12:07:23,459 - ERROR - Pipeline failed: 'AuctionScraper' object has no attribute 'scrape_all_organizations'
+2025-11-30 12:07:23,459 - ERROR - Pipeline failed: 'AuctionScraper' object has no attribute 'scrape_all_organizations'
+2025-11-30 12:07:40,482 - INFO - ==================================================
+2025-11-30 12:07:40,482 - INFO - Starting Auction Pipeline
+2025-11-30 12:07:40,482 - INFO - ==================================================
+2025-11-30 12:07:40,482 - INFO - Cache expired or not found for key: scraping_2025-11-30
+2025-11-30 12:07:40,482 - INFO - Starting web scraping...
+2025-11-30 12:07:40,714 - INFO - Scraping organizations from https://www.automart.co.kr/inc/pub_auction/pub_auction_announceList_ajax.asp
+2025-11-30 12:07:41,541 - INFO - Found 132 organizations
+2025-11-30 12:07:41,542 - ERROR - Scraping failed: list indices must be integers or slices, not str
+2025-11-30 12:07:41,542 - ERROR - Pipeline failed: list indices must be integers or slices, not str
+2025-11-30 12:07:41,542 - ERROR - Pipeline failed: list indices must be integers or slices, not str
+2025-11-30 12:08:00,832 - INFO - ==================================================
+2025-11-30 12:08:00,832 - INFO - Starting Auction Pipeline
+2025-11-30 12:08:00,832 - INFO - ==================================================
+2025-11-30 12:08:00,832 - INFO - Cache expired or not found for key: scraping_2025-11-30
+2025-11-30 12:08:00,832 - INFO - Starting web scraping...
+2025-11-30 12:08:01,000 - INFO - Scraping organizations from https://www.automart.co.kr/inc/pub_auction/pub_auction_announceList_ajax.asp
+2025-11-30 12:08:01,854 - INFO - Found 132 organizations
+2025-11-30 12:08:01,856 - INFO - Cache saved for key: scraping_2025-11-30
+2025-11-30 12:08:01,858 - INFO - Scraping completed. Data saved to output/auction_results_20251130_120801.json
+2025-11-30 12:08:01,858 - INFO - Cache expired or not found for key: analysis_2025-11-30_ef50c335
+2025-11-30 12:08:01,858 - INFO - Starting data analysis...
+2025-11-30 12:08:01,859 - INFO - Cache saved for key: analysis_2025-11-30_ef50c335
+2025-11-30 12:08:01,860 - INFO - Analysis completed. Stats saved to output/auction_statistics_20251130_120801.json
+2025-11-30 12:08:01,860 - INFO - Updating frontend data...
+2025-11-30 12:08:01,862 - INFO - Cache hit for key: analysis_2025-11-30_ef50c335
+2025-11-30 12:08:01,863 - INFO - Frontend data updated successfully
+2025-11-30 12:08:01,863 - INFO - ==================================================
+2025-11-30 12:08:01,863 - INFO - Pipeline completed successfully!
+2025-11-30 12:08:01,863 - INFO - Execution time: 1.03 seconds
+2025-11-30 12:08:01,863 - INFO - Organizations: 132
+2025-11-30 12:08:01,863 - INFO - Vehicles: 1018
+2025-11-30 12:08:01,863 - INFO - ==================================================
+2025-11-30 12:08:17,654 - INFO - ==================================================
+2025-11-30 12:08:17,654 - INFO - Starting Auction Pipeline
+2025-11-30 12:08:17,654 - INFO - ==================================================
+2025-11-30 12:08:17,654 - INFO - Cache hit for key: scraping_2025-11-30
+2025-11-30 12:08:17,655 - INFO - Cache hit for key: analysis_2025-11-30_ef50c335
+2025-11-30 12:08:17,655 - INFO - Updating frontend data...
+2025-11-30 12:08:17,657 - INFO - Cache hit for key: analysis_2025-11-30_ef50c335
+2025-11-30 12:08:17,657 - INFO - Frontend data updated successfully
+2025-11-30 12:08:17,657 - INFO - ==================================================
+2025-11-30 12:08:17,657 - INFO - Pipeline completed successfully!
+2025-11-30 12:08:17,657 - INFO - Execution time: 0.00 seconds
+2025-11-30 12:08:17,657 - INFO - Organizations: 132
+2025-11-30 12:08:17,657 - INFO - Vehicles: 1018
+2025-11-30 12:08:17,657 - INFO - ==================================================
+2025-11-30 12:08:17,698 - INFO - ==================================================
+2025-11-30 12:08:17,698 - INFO - Starting Auction Pipeline
+2025-11-30 12:08:17,698 - INFO - ==================================================
+2025-11-30 12:08:17,698 - INFO - Force refresh: deleted scraping cache
+2025-11-30 12:08:17,698 - INFO - Cache expired or not found for key: scraping_2025-11-30
+2025-11-30 12:08:17,698 - INFO - Starting web scraping...
+2025-11-30 12:08:17,855 - INFO - Scraping organizations from https://www.automart.co.kr/inc/pub_auction/pub_auction_announceList_ajax.asp
+2025-11-30 12:08:18,628 - INFO - Found 132 organizations
+2025-11-30 12:08:18,630 - INFO - Cache saved for key: scraping_2025-11-30
+2025-11-30 12:08:18,632 - INFO - Scraping completed. Data saved to output/auction_results_20251130_120818.json
+2025-11-30 12:08:18,632 - INFO - Cache hit for key: analysis_2025-11-30_ef50c335
+2025-11-30 12:08:18,632 - INFO - Updating frontend data...
+2025-11-30 12:08:18,634 - INFO - Cache hit for key: analysis_2025-11-30_ef50c335
+2025-11-30 12:08:18,634 - INFO - Frontend data updated successfully
+2025-11-30 12:08:18,635 - INFO - ==================================================
+2025-11-30 12:08:18,635 - INFO - Pipeline completed successfully!
+2025-11-30 12:08:18,635 - INFO - Execution time: 0.94 seconds
+2025-11-30 12:08:18,635 - INFO - Organizations: 132
+2025-11-30 12:08:18,635 - INFO - Vehicles: 1018
+2025-11-30 12:08:18,635 - INFO - ==================================================
+2025-11-30 12:08:18,689 - INFO - Cache hit for key: analysis_2025-11-30_ef50c335
+2025-11-30 12:08:18,689 - INFO - Statistics analysis completed
+2025-11-30 12:08:26,505 - INFO - ==================================================
+2025-11-30 12:08:26,505 - INFO - Starting Auction Pipeline
+2025-11-30 12:08:26,505 - INFO - ==================================================
+2025-11-30 12:08:26,506 - INFO - Cache hit for key: scraping_2025-11-30
+2025-11-30 12:08:26,506 - INFO - Cache hit for key: analysis_2025-11-30_ef50c335
+2025-11-30 12:08:26,506 - INFO - Updating frontend data...
+2025-11-30 12:08:26,508 - INFO - Cache hit for key: analysis_2025-11-30_ef50c335
+2025-11-30 12:08:26,508 - INFO - Frontend data updated successfully
+2025-11-30 12:08:26,508 - INFO - ==================================================
+2025-11-30 12:08:26,508 - INFO - Pipeline completed successfully!
+2025-11-30 12:08:26,508 - INFO - Execution time: 0.00 seconds
+2025-11-30 12:08:26,508 - INFO - Organizations: 132
+2025-11-30 12:08:26,508 - INFO - Vehicles: 1018
+2025-11-30 12:08:26,508 - INFO - ==================================================
+2025-11-30 12:08:26,552 - INFO - ==================================================
+2025-11-30 12:08:26,552 - INFO - Starting Auction Pipeline
+2025-11-30 12:08:26,552 - INFO - ==================================================
+2025-11-30 12:08:26,552 - INFO - Force refresh: deleted scraping cache
+2025-11-30 12:08:26,553 - INFO - Cache expired or not found for key: scraping_2025-11-30
+2025-11-30 12:08:26,553 - INFO - Starting web scraping...
+2025-11-30 12:08:26,703 - INFO - Scraping organizations from https://www.automart.co.kr/inc/pub_auction/pub_auction_announceList_ajax.asp
+2025-11-30 12:08:27,482 - INFO - Found 132 organizations
+2025-11-30 12:08:27,485 - INFO - Cache saved for key: scraping_2025-11-30
+2025-11-30 12:08:27,487 - INFO - Scraping completed. Data saved to output/auction_results_20251130_120827.json
+2025-11-30 12:08:27,487 - INFO - Cache hit for key: analysis_2025-11-30_ef50c335
+2025-11-30 12:08:27,487 - INFO - Updating frontend data...
+2025-11-30 12:08:27,490 - INFO - Cache hit for key: analysis_2025-11-30_ef50c335
+2025-11-30 12:08:27,490 - INFO - Frontend data updated successfully
+2025-11-30 12:08:27,490 - INFO - ==================================================
+2025-11-30 12:08:27,490 - INFO - Pipeline completed successfully!
+2025-11-30 12:08:27,490 - INFO - Execution time: 0.94 seconds
+2025-11-30 12:08:27,490 - INFO - Organizations: 132
+2025-11-30 12:08:27,490 - INFO - Vehicles: 1018
+2025-11-30 12:08:27,490 - INFO - ==================================================
+2025-11-30 12:08:27,547 - INFO - Cache hit for key: analysis_2025-11-30_ef50c335
+2025-11-30 12:08:27,547 - INFO - Statistics analysis completed
+2025-11-30 12:08:52,675 - INFO - ==================================================
+2025-11-30 12:08:52,676 - INFO - Starting Auction Pipeline
+2025-11-30 12:08:52,676 - INFO - ==================================================
+2025-11-30 12:08:52,677 - INFO - Cache hit for key: scraping_2025-11-30
+2025-11-30 12:08:52,677 - INFO - Cache hit for key: analysis_2025-11-30_ef50c335
+2025-11-30 12:08:52,677 - INFO - Updating frontend data...
+2025-11-30 12:08:52,679 - INFO - Cache hit for key: analysis_2025-11-30_ef50c335
+2025-11-30 12:08:52,679 - INFO - Frontend data updated successfully
+2025-11-30 12:08:52,679 - INFO - ==================================================
+2025-11-30 12:08:52,680 - INFO - Pipeline completed successfully!
+2025-11-30 12:08:52,680 - INFO - Execution time: 0.00 seconds
+2025-11-30 12:08:52,680 - INFO - Organizations: 132
+2025-11-30 12:08:52,680 - INFO - Vehicles: 1018
+2025-11-30 12:08:52,680 - INFO - ==================================================
+2025-11-30 12:08:52,719 - INFO - ==================================================
+2025-11-30 12:08:52,719 - INFO - Starting Auction Pipeline
+2025-11-30 12:08:52,719 - INFO - ==================================================
+2025-11-30 12:08:52,719 - INFO - Force refresh: deleted scraping cache
+2025-11-30 12:08:52,719 - INFO - Cache expired or not found for key: scraping_2025-11-30
+2025-11-30 12:08:52,719 - INFO - Starting web scraping...
+2025-11-30 12:08:52,881 - INFO - Scraping organizations from https://www.automart.co.kr/inc/pub_auction/pub_auction_announceList_ajax.asp
+2025-11-30 12:08:53,660 - INFO - Found 132 organizations
+2025-11-30 12:08:53,662 - INFO - Cache saved for key: scraping_2025-11-30
+2025-11-30 12:08:53,664 - INFO - Scraping completed. Data saved to output/auction_results_20251130_120853.json
+2025-11-30 12:08:53,665 - INFO - Cache hit for key: analysis_2025-11-30_ef50c335
+2025-11-30 12:08:53,665 - INFO - Updating frontend data...
+2025-11-30 12:08:53,667 - INFO - Cache hit for key: analysis_2025-11-30_ef50c335
+2025-11-30 12:08:53,667 - INFO - Frontend data updated successfully
+2025-11-30 12:08:53,667 - INFO - ==================================================
+2025-11-30 12:08:53,667 - INFO - Pipeline completed successfully!
+2025-11-30 12:08:53,667 - INFO - Execution time: 0.95 seconds
+2025-11-30 12:08:53,667 - INFO - Organizations: 132
+2025-11-30 12:08:53,667 - INFO - Vehicles: 1018
+2025-11-30 12:08:53,667 - INFO - ==================================================
+2025-11-30 12:08:53,720 - INFO - Cache hit for key: analysis_2025-11-30_ef50c335
+2025-11-30 12:08:53,720 - INFO - Statistics analysis completed
+2025-11-30 12:10:15,045 - INFO - ==================================================
+2025-11-30 12:10:15,046 - INFO - Starting Auction Pipeline
+2025-11-30 12:10:15,046 - INFO - ==================================================
+2025-11-30 12:10:15,046 - INFO - Force refresh: deleted scraping cache
+2025-11-30 12:10:15,046 - INFO - Cache expired or not found for key: scraping_2025-11-30
+2025-11-30 12:10:15,046 - INFO - Starting web scraping...
+2025-11-30 12:10:15,217 - INFO - Scraping organizations from https://www.automart.co.kr/inc/pub_auction/pub_auction_announceList_ajax.asp
+2025-11-30 12:10:16,000 - INFO - Found 132 organizations
+2025-11-30 12:10:16,002 - INFO - Cache saved for key: scraping_2025-11-30
+2025-11-30 12:10:16,004 - INFO - Scraping completed. Data saved to output/auction_results_20251130_121016.json
+2025-11-30 12:10:16,005 - INFO - Cache hit for key: analysis_2025-11-30_ef50c335
+2025-11-30 12:10:16,005 - INFO - Updating frontend data...
+2025-11-30 12:10:16,007 - INFO - Cache hit for key: analysis_2025-11-30_ef50c335
+2025-11-30 12:10:16,007 - INFO - Frontend data updated successfully
+2025-11-30 12:10:16,008 - INFO - ==================================================
+2025-11-30 12:10:16,008 - INFO - Pipeline completed successfully!
+2025-11-30 12:10:16,008 - INFO - Execution time: 0.96 seconds
+2025-11-30 12:10:16,008 - INFO - Organizations: 132
+2025-11-30 12:10:16,008 - INFO - Vehicles: 1018
+2025-11-30 12:10:16,008 - INFO - ==================================================
+2025-11-30 12:10:20,750 - INFO - All cache cleared
+2025-11-30 12:10:20,788 - INFO - ==================================================
+2025-11-30 12:10:20,788 - INFO - Starting Auction Pipeline
+2025-11-30 12:10:20,788 - INFO - ==================================================
+2025-11-30 12:10:20,788 - INFO - Cache expired or not found for key: scraping_2025-11-30
+2025-11-30 12:10:20,788 - INFO - Starting web scraping...
+2025-11-30 12:10:20,934 - INFO - Scraping organizations from https://www.automart.co.kr/inc/pub_auction/pub_auction_announceList_ajax.asp
+2025-11-30 12:10:21,724 - INFO - Found 132 organizations
+2025-11-30 12:10:21,727 - INFO - Cache saved for key: scraping_2025-11-30
+2025-11-30 12:10:21,730 - INFO - Scraping completed. Data saved to output/auction_results_20251130_121021.json
+2025-11-30 12:10:21,730 - INFO - Cache expired or not found for key: analysis_2025-11-30_ef50c335
+2025-11-30 12:10:21,730 - INFO - Starting data analysis...
+2025-11-30 12:10:21,731 - INFO - Cache saved for key: analysis_2025-11-30_ef50c335
+2025-11-30 12:10:21,731 - INFO - Analysis completed. Stats saved to output/auction_statistics_20251130_121021.json
+2025-11-30 12:10:21,731 - INFO - Updating frontend data...
+2025-11-30 12:10:21,733 - INFO - Cache hit for key: analysis_2025-11-30_ef50c335
+2025-11-30 12:10:21,733 - INFO - Frontend data updated successfully
+2025-11-30 12:10:21,734 - INFO - ==================================================
+2025-11-30 12:10:21,734 - INFO - Pipeline completed successfully!
+2025-11-30 12:10:21,734 - INFO - Execution time: 0.95 seconds
+2025-11-30 12:10:21,734 - INFO - Organizations: 132
+2025-11-30 12:10:21,734 - INFO - Vehicles: 1018
+2025-11-30 12:10:21,734 - INFO - ==================================================
+2025-11-30 12:10:26,445 - INFO - ==================================================
+2025-11-30 12:10:26,445 - INFO - Starting Auction Pipeline
+2025-11-30 12:10:26,445 - INFO - ==================================================
+2025-11-30 12:10:26,445 - INFO - Cache expired or not found for key: scraping_2025-11-30
+2025-11-30 12:10:26,445 - INFO - Starting web scraping...
+2025-11-30 12:10:26,565 - INFO - Scraping organizations from https://www.automart.co.kr/inc/pub_auction/pub_auction_announceList_ajax.asp
+2025-11-30 12:10:27,357 - INFO - Found 132 organizations
+2025-11-30 12:10:27,360 - INFO - Cache saved for key: scraping_2025-11-30
+2025-11-30 12:10:27,363 - INFO - Scraping completed. Data saved to output/auction_results_20251130_121027.json
+2025-11-30 12:10:27,363 - INFO - Cache expired or not found for key: analysis_2025-11-30_ef50c335
+2025-11-30 12:10:27,363 - INFO - Starting data analysis...
+2025-11-30 12:10:27,364 - INFO - Cache saved for key: analysis_2025-11-30_ef50c335
+2025-11-30 12:10:27,364 - INFO - Analysis completed. Stats saved to output/auction_statistics_20251130_121027.json
+2025-11-30 12:10:27,364 - INFO - Updating frontend data...
+2025-11-30 12:10:27,367 - INFO - Cache hit for key: analysis_2025-11-30_ef50c335
+2025-11-30 12:10:27,367 - INFO - Frontend data updated successfully
+2025-11-30 12:10:27,367 - INFO - ==================================================
+2025-11-30 12:10:27,368 - INFO - Pipeline completed successfully!
+2025-11-30 12:10:27,368 - INFO - Execution time: 0.92 seconds
+2025-11-30 12:10:27,368 - INFO - Organizations: 132
+2025-11-30 12:10:27,368 - INFO - Vehicles: 1018
+2025-11-30 12:10:27,368 - INFO - ==================================================
+2025-11-30 12:10:35,491 - INFO - All cache cleared
+2025-11-30 12:34:18,162 - INFO - All cache cleared
+2025-11-30 12:34:21,671 - INFO - All cache cleared

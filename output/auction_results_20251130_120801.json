@@ -1,0 +1,3563 @@
+{
+  "scraping_date": "2025-11-30T12:08:01.854341",
+  "pipeline_version": "1.0",
+  "total_organizations": 132,
+  "total_vehicles": 1018,
+  "organizations": [
+    {
+      "organization_type": "검찰청/경찰청",
+      "organization_name": "검찰청",
+      "sub_organization": "서울중앙지방검찰청",
+      "announcement_date": "2025-11-28",
+      "announcement_time": "14:00",
+      "total_vehicles": 1,
+      "result_url": "/views/pub_auction/Pub_CarHW/sisul_BidResult.asp?mode=GMPS04&menuNo=6&NotNo=GMPS042025A3&bidType=6",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHW/sisul_BidResult.asp?mode=GMPS04&menuNo=6&NotNo=GMPS042025A3&bidType=6",
+      "bid_type": "6",
+      "url_params": {
+        "mode": [
+          "GMPS04"
+        ],
+        "menuNo": [
+          "6"
+        ],
+        "NotNo": [
+          "GMPS042025A3"
+        ],
+        "bidType": [
+          "6"
+        ]
+      }
+    },
+    {
+      "organization_type": "금융기관",
+      "organization_name": "토요타파이낸셜",
+      "sub_organization": "토요타파이낸셜",
+      "announcement_date": "2025-11-28",
+      "announcement_time": "14:00",
+      "total_vehicles": 2,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBATY&grCom=GMTY01&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBATY&grCom=GMTY01&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGBATY"
+        ],
+        "grCom": [
+          "GMTY01"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "금융기관",
+      "organization_name": "오케이저축은행",
+      "sub_organization": "(주)오케이저축은행",
+      "announcement_date": "2025-11-28",
+      "announcement_time": "14:00",
+      "total_vehicles": 1,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBAOK&grCom=GMOK01&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBAOK&grCom=GMOK01&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGBAOK"
+        ],
+        "grCom": [
+          "GMOK01"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "금융기관",
+      "organization_name": "포르쉐파이낸셜서비스코리아",
+      "sub_organization": "포르쉐파이낸셜서비스코리아(주)",
+      "announcement_date": "2025-11-28",
+      "announcement_time": "14:00",
+      "total_vehicles": 1,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBAST&grCom=GMST23&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBAST&grCom=GMST23&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGBAST"
+        ],
+        "grCom": [
+          "GMST23"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "금융기관",
+      "organization_name": "메르세데스-벤츠 파이낸셜 서비스 코리아(주)",
+      "sub_organization": "메르세데스-벤츠 파이낸셜 서비스 코리아(주)",
+      "announcement_date": "2025-11-28",
+      "announcement_time": "14:00",
+      "total_vehicles": 3,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBABZ&grCom=GMBZ01&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBABZ&grCom=GMBZ01&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGBABZ"
+        ],
+        "grCom": [
+          "GMBZ01"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "금융기관",
+      "organization_name": "메르세데스벤츠모빌리티코리아(주)",
+      "sub_organization": "메르세데스벤츠모빌리티코리아(주)",
+      "announcement_date": "2025-11-28",
+      "announcement_time": "14:00",
+      "total_vehicles": 7,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBABB&grCom=GMBZ05&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBABB&grCom=GMBZ05&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGBABB"
+        ],
+        "grCom": [
+          "GMBZ05"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "회원사",
+      "organization_name": "회원사 공개매각",
+      "sub_organization": "회원사",
+      "announcement_date": "2025-11-28",
+      "announcement_time": "14:00",
+      "total_vehicles": 57,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGGEGE&grCom=GMAM01&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGGEGE&grCom=GMAM01&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGGEGE"
+        ],
+        "grCom": [
+          "GMAM01"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "관공서공매(세무)",
+      "organization_name": "서울특별시",
+      "sub_organization": "강서구청",
+      "announcement_date": "2025-11-28",
+      "announcement_time": "14:00",
+      "total_vehicles": 2,
+      "result_url": "/views/pub_auction/Pub_CarInfo/sisul_BidResult.asp?mode=GMSW16&menuNo=6&NotNo=GMSW162025A4&bidType=3",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarInfo/sisul_BidResult.asp?mode=GMSW16&menuNo=6&NotNo=GMSW162025A4&bidType=3",
+      "bid_type": "3",
+      "url_params": {
+        "mode": [
+          "GMSW16"
+        ],
+        "menuNo": [
+          "6"
+        ],
+        "NotNo": [
+          "GMSW162025A4"
+        ],
+        "bidType": [
+          "3"
+        ]
+      }
+    },
+    {
+      "organization_type": "관공서공매(세무)",
+      "organization_name": "경기도",
+      "sub_organization": "남양주시청",
+      "announcement_date": "2025-11-28",
+      "announcement_time": "14:00",
+      "total_vehicles": 7,
+      "result_url": "/views/pub_auction/Pub_CarInfo/sisul_BidResult.asp?mode=GMKK15&menuNo=6&NotNo=GMKK152025A2251&bidType=3",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarInfo/sisul_BidResult.asp?mode=GMKK15&menuNo=6&NotNo=GMKK152025A2251&bidType=3",
+      "bid_type": "3",
+      "url_params": {
+        "mode": [
+          "GMKK15"
+        ],
+        "menuNo": [
+          "6"
+        ],
+        "NotNo": [
+          "GMKK152025A2251"
+        ],
+        "bidType": [
+          "3"
+        ]
+      }
+    },
+    {
+      "organization_type": "관공서공매(세무)",
+      "organization_name": "경기도",
+      "sub_organization": "용인시 처인구청",
+      "announcement_date": "2025-11-28",
+      "announcement_time": "14:00",
+      "total_vehicles": 2,
+      "result_url": "/views/pub_auction/Pub_CarInfo/sisul_BidResult.asp?mode=GMKK38&menuNo=6&NotNo=GMKK382025A1207&bidType=3",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarInfo/sisul_BidResult.asp?mode=GMKK38&menuNo=6&NotNo=GMKK382025A1207&bidType=3",
+      "bid_type": "3",
+      "url_params": {
+        "mode": [
+          "GMKK38"
+        ],
+        "menuNo": [
+          "6"
+        ],
+        "NotNo": [
+          "GMKK382025A1207"
+        ],
+        "bidType": [
+          "3"
+        ]
+      }
+    },
+    {
+      "organization_type": "관공서공매(세무)",
+      "organization_name": "광주광역시",
+      "sub_organization": "광주북구청",
+      "announcement_date": "2025-11-28",
+      "announcement_time": "14:00",
+      "total_vehicles": 1,
+      "result_url": "/views/pub_auction/Pub_CarInfo/sisul_BidResult.asp?mode=GMKJ07&menuNo=6&NotNo=GMKJ072025A1809&bidType=3",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarInfo/sisul_BidResult.asp?mode=GMKJ07&menuNo=6&NotNo=GMKJ072025A1809&bidType=3",
+      "bid_type": "3",
+      "url_params": {
+        "mode": [
+          "GMKJ07"
+        ],
+        "menuNo": [
+          "6"
+        ],
+        "NotNo": [
+          "GMKJ072025A1809"
+        ],
+        "bidType": [
+          "3"
+        ]
+      }
+    },
+    {
+      "organization_type": "관공서공매(세무)",
+      "organization_name": "경상남도",
+      "sub_organization": "창원시 성산구청",
+      "announcement_date": "2025-11-28",
+      "announcement_time": "14:00",
+      "total_vehicles": 1,
+      "result_url": "/views/pub_auction/Pub_CarInfo/sisul_BidResult.asp?mode=GMKN05&menuNo=6&NotNo=GMKN052025A500&bidType=3",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarInfo/sisul_BidResult.asp?mode=GMKN05&menuNo=6&NotNo=GMKN052025A500&bidType=3",
+      "bid_type": "3",
+      "url_params": {
+        "mode": [
+          "GMKN05"
+        ],
+        "menuNo": [
+          "6"
+        ],
+        "NotNo": [
+          "GMKN052025A500"
+        ],
+        "bidType": [
+          "3"
+        ]
+      }
+    },
+    {
+      "organization_type": "관공서공매(세무)",
+      "organization_name": "강원도",
+      "sub_organization": "정선군청",
+      "announcement_date": "2025-11-28",
+      "announcement_time": "13:00",
+      "total_vehicles": 1,
+      "result_url": "/views/pub_auction/Pub_CarInfo/sisul_BidResult.asp?mode=GMKW17&menuNo=6&NotNo=GMKW172025A1168&bidType=3",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarInfo/sisul_BidResult.asp?mode=GMKW17&menuNo=6&NotNo=GMKW172025A1168&bidType=3",
+      "bid_type": "3",
+      "url_params": {
+        "mode": [
+          "GMKW17"
+        ],
+        "menuNo": [
+          "6"
+        ],
+        "NotNo": [
+          "GMKW172025A1168"
+        ],
+        "bidType": [
+          "3"
+        ]
+      }
+    },
+    {
+      "organization_type": "금융기관",
+      "organization_name": "BMW파이낸셜",
+      "sub_organization": "BMW파이낸셜",
+      "announcement_date": "2025-11-28",
+      "announcement_time": "12:00",
+      "total_vehicles": 10,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBABM&grCom=GMBM01&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBABM&grCom=GMBM01&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGBABM"
+        ],
+        "grCom": [
+          "GMBM01"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "금융기관",
+      "organization_name": "BMW파이낸셜",
+      "sub_organization": "BMW파이낸셜",
+      "announcement_date": "2025-11-27",
+      "announcement_time": "16:30",
+      "total_vehicles": 9,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBABM&grCom=GMBM01&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBABM&grCom=GMBM01&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGBABM"
+        ],
+        "grCom": [
+          "GMBM01"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "금융기관",
+      "organization_name": "메르세데스벤츠모빌리티코리아(주)",
+      "sub_organization": "메르세데스벤츠모빌리티코리아(주)",
+      "announcement_date": "2025-11-27",
+      "announcement_time": "14:00",
+      "total_vehicles": 2,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBABB&grCom=GMBZ05&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBABB&grCom=GMBZ05&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGBABB"
+        ],
+        "grCom": [
+          "GMBZ05"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "회원사",
+      "organization_name": "회원사 공개매각",
+      "sub_organization": "회원사",
+      "announcement_date": "2025-11-27",
+      "announcement_time": "14:00",
+      "total_vehicles": 62,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGGEGE&grCom=GMAM01&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGGEGE&grCom=GMAM01&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGGEGE"
+        ],
+        "grCom": [
+          "GMAM01"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "개인",
+      "organization_name": "개인 공개매각",
+      "sub_organization": "개인",
+      "announcement_date": "2025-11-27",
+      "announcement_time": "14:00",
+      "total_vehicles": 1,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGGEGK&grCom=GMGK01&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGGEGK&grCom=GMGK01&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGGEGK"
+        ],
+        "grCom": [
+          "GMGK01"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "금융기관",
+      "organization_name": "하나캐피탈",
+      "sub_organization": "하나캐피탈(미래)",
+      "announcement_date": "2025-11-27",
+      "announcement_time": "12:00",
+      "total_vehicles": 1,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBAHN&grCom=GMHN05&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBAHN&grCom=GMHN05&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGBAHN"
+        ],
+        "grCom": [
+          "GMHN05"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "금융기관",
+      "organization_name": "BMW파이낸셜",
+      "sub_organization": "BMW파이낸셜",
+      "announcement_date": "2025-11-26",
+      "announcement_time": "16:30",
+      "total_vehicles": 8,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBABM&grCom=GMBM01&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBABM&grCom=GMBM01&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGBABM"
+        ],
+        "grCom": [
+          "GMBM01"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "검찰청/경찰청",
+      "organization_name": "압수(경찰청)",
+      "sub_organization": "강원 고성경찰서(압수)",
+      "announcement_date": "2025-11-26",
+      "announcement_time": "14:00",
+      "total_vehicles": 1,
+      "result_url": "/views/pub_auction/Pub_CarHW/sisul_BidResult.asp?mode=GMPZ56&menuNo=6&NotNo=GMPZ562025A1&bidType=6",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHW/sisul_BidResult.asp?mode=GMPZ56&menuNo=6&NotNo=GMPZ562025A1&bidType=6",
+      "bid_type": "6",
+      "url_params": {
+        "mode": [
+          "GMPZ56"
+        ],
+        "menuNo": [
+          "6"
+        ],
+        "NotNo": [
+          "GMPZ562025A1"
+        ],
+        "bidType": [
+          "6"
+        ]
+      }
+    },
+    {
+      "organization_type": "금융기관",
+      "organization_name": "토요타파이낸셜",
+      "sub_organization": "토요타파이낸셜",
+      "announcement_date": "2025-11-26",
+      "announcement_time": "14:00",
+      "total_vehicles": 2,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBATY&grCom=GMTY01&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBATY&grCom=GMTY01&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGBATY"
+        ],
+        "grCom": [
+          "GMTY01"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "금융기관",
+      "organization_name": "오케이저축은행",
+      "sub_organization": "(주)오케이저축은행",
+      "announcement_date": "2025-11-26",
+      "announcement_time": "14:00",
+      "total_vehicles": 1,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBAOK&grCom=GMOK01&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBAOK&grCom=GMOK01&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGBAOK"
+        ],
+        "grCom": [
+          "GMOK01"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "금융기관",
+      "organization_name": "포르쉐파이낸셜서비스코리아",
+      "sub_organization": "포르쉐파이낸셜서비스코리아(주)",
+      "announcement_date": "2025-11-26",
+      "announcement_time": "14:00",
+      "total_vehicles": 1,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBAST&grCom=GMST23&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBAST&grCom=GMST23&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGBAST"
+        ],
+        "grCom": [
+          "GMST23"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "금융기관",
+      "organization_name": "메르세데스-벤츠 파이낸셜 서비스 코리아(주)",
+      "sub_organization": "메르세데스-벤츠 파이낸셜 서비스 코리아(주)",
+      "announcement_date": "2025-11-26",
+      "announcement_time": "14:00",
+      "total_vehicles": 1,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBABZ&grCom=GMBZ01&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBABZ&grCom=GMBZ01&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGBABZ"
+        ],
+        "grCom": [
+          "GMBZ01"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "금융기관",
+      "organization_name": "메르세데스벤츠모빌리티코리아(주)",
+      "sub_organization": "메르세데스벤츠모빌리티코리아(주)",
+      "announcement_date": "2025-11-26",
+      "announcement_time": "14:00",
+      "total_vehicles": 5,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBABB&grCom=GMBZ05&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBABB&grCom=GMBZ05&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGBABB"
+        ],
+        "grCom": [
+          "GMBZ05"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "회원사",
+      "organization_name": "회원사 공개매각",
+      "sub_organization": "회원사",
+      "announcement_date": "2025-11-26",
+      "announcement_time": "14:00",
+      "total_vehicles": 59,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGGEGE&grCom=GMAM01&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGGEGE&grCom=GMAM01&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGGEGE"
+        ],
+        "grCom": [
+          "GMAM01"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "금융기관",
+      "organization_name": "KB국민카드",
+      "sub_organization": "KB국민카드",
+      "announcement_date": "2025-11-26",
+      "announcement_time": "14:00",
+      "total_vehicles": 8,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBAKB&grCom=GMKB00&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBAKB&grCom=GMKB00&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGBAKB"
+        ],
+        "grCom": [
+          "GMKB00"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "관공서공매(세무)",
+      "organization_name": "경기도",
+      "sub_organization": "군포시청",
+      "announcement_date": "2025-11-26",
+      "announcement_time": "14:00",
+      "total_vehicles": 4,
+      "result_url": "/views/pub_auction/Pub_CarInfo/sisul_BidResult.asp?mode=GMKK03&menuNo=6&NotNo=GMKK032025A1591&bidType=3",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarInfo/sisul_BidResult.asp?mode=GMKK03&menuNo=6&NotNo=GMKK032025A1591&bidType=3",
+      "bid_type": "3",
+      "url_params": {
+        "mode": [
+          "GMKK03"
+        ],
+        "menuNo": [
+          "6"
+        ],
+        "NotNo": [
+          "GMKK032025A1591"
+        ],
+        "bidType": [
+          "3"
+        ]
+      }
+    },
+    {
+      "organization_type": "관공서공매(세무)",
+      "organization_name": "충청남도",
+      "sub_organization": "보령시청",
+      "announcement_date": "2025-11-26",
+      "announcement_time": "14:00",
+      "total_vehicles": 1,
+      "result_url": "/views/pub_auction/Pub_CarInfo/sisul_BidResult.asp?mode=GMCN14&menuNo=6&NotNo=GMCN142025A1950&bidType=3",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarInfo/sisul_BidResult.asp?mode=GMCN14&menuNo=6&NotNo=GMCN142025A1950&bidType=3",
+      "bid_type": "3",
+      "url_params": {
+        "mode": [
+          "GMCN14"
+        ],
+        "menuNo": [
+          "6"
+        ],
+        "NotNo": [
+          "GMCN142025A1950"
+        ],
+        "bidType": [
+          "3"
+        ]
+      }
+    },
+    {
+      "organization_type": "금융기관",
+      "organization_name": "하나캐피탈",
+      "sub_organization": "하나캐피탈",
+      "announcement_date": "2025-11-26",
+      "announcement_time": "12:00",
+      "total_vehicles": 4,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBAHN&grCom=GMHN04&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBAHN&grCom=GMHN04&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGBAHN"
+        ],
+        "grCom": [
+          "GMHN04"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "금융기관",
+      "organization_name": "하나캐피탈",
+      "sub_organization": "하나캐피탈(미래)",
+      "announcement_date": "2025-11-26",
+      "announcement_time": "12:00",
+      "total_vehicles": 2,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBAHN&grCom=GMHN05&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBAHN&grCom=GMHN05&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGBAHN"
+        ],
+        "grCom": [
+          "GMHN05"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "금융기관",
+      "organization_name": "BMW파이낸셜",
+      "sub_organization": "BMW파이낸셜",
+      "announcement_date": "2025-11-25",
+      "announcement_time": "16:30",
+      "total_vehicles": 7,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBABM&grCom=GMBM01&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBABM&grCom=GMBM01&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGBABM"
+        ],
+        "grCom": [
+          "GMBM01"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "금융기관",
+      "organization_name": "BMW파이낸셜",
+      "sub_organization": "BMW파이낸셜",
+      "announcement_date": "2025-11-25",
+      "announcement_time": "16:30",
+      "total_vehicles": 1,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBABM&grCom=GMBM06&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBABM&grCom=GMBM06&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGBABM"
+        ],
+        "grCom": [
+          "GMBM06"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "금융기관",
+      "organization_name": "하나캐피탈",
+      "sub_organization": "하나캐피탈(미래)",
+      "announcement_date": "2025-11-25",
+      "announcement_time": "16:00",
+      "total_vehicles": 2,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBAHN&grCom=GMHN05&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBAHN&grCom=GMHN05&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGBAHN"
+        ],
+        "grCom": [
+          "GMHN05"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "검찰청/경찰청",
+      "organization_name": "압수(경찰청)",
+      "sub_organization": "경기 시흥경찰서(압수)",
+      "announcement_date": "2025-11-25",
+      "announcement_time": "14:00",
+      "total_vehicles": 2,
+      "result_url": "/views/pub_auction/Pub_CarHW/sisul_BidResult.asp?mode=GMPY80&menuNo=6&NotNo=GMPY802025A3&bidType=6",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHW/sisul_BidResult.asp?mode=GMPY80&menuNo=6&NotNo=GMPY802025A3&bidType=6",
+      "bid_type": "6",
+      "url_params": {
+        "mode": [
+          "GMPY80"
+        ],
+        "menuNo": [
+          "6"
+        ],
+        "NotNo": [
+          "GMPY802025A3"
+        ],
+        "bidType": [
+          "6"
+        ]
+      }
+    },
+    {
+      "organization_type": "금융기관",
+      "organization_name": "엔비에이치(NBH)캐피탈(주)",
+      "sub_organization": "엔비에이치(NBH)캐피탈(주)",
+      "announcement_date": "2025-11-25",
+      "announcement_time": "14:00",
+      "total_vehicles": 1,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBANB&grCom=GMNBH1&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBANB&grCom=GMNBH1&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGBANB"
+        ],
+        "grCom": [
+          "GMNBH1"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "금융기관",
+      "organization_name": "메르세데스-벤츠 파이낸셜 서비스 코리아(주)",
+      "sub_organization": "메르세데스-벤츠 파이낸셜 서비스 코리아(주)",
+      "announcement_date": "2025-11-25",
+      "announcement_time": "14:00",
+      "total_vehicles": 1,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBABZ&grCom=GMBZ03&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBABZ&grCom=GMBZ03&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGBABZ"
+        ],
+        "grCom": [
+          "GMBZ03"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "금융기관",
+      "organization_name": "메르세데스-벤츠 파이낸셜 서비스 코리아(주)",
+      "sub_organization": "메르세데스-벤츠 파이낸셜 서비스 코리아(주)",
+      "announcement_date": "2025-11-25",
+      "announcement_time": "14:00",
+      "total_vehicles": 1,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBABZ&grCom=GMBZ01&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBABZ&grCom=GMBZ01&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGBABZ"
+        ],
+        "grCom": [
+          "GMBZ01"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "금융기관",
+      "organization_name": "메르세데스벤츠모빌리티코리아(주)",
+      "sub_organization": "메르세데스벤츠모빌리티코리아(주)",
+      "announcement_date": "2025-11-25",
+      "announcement_time": "14:00",
+      "total_vehicles": 10,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBABB&grCom=GMBZ05&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBABB&grCom=GMBZ05&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGBABB"
+        ],
+        "grCom": [
+          "GMBZ05"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "회원사",
+      "organization_name": "회원사 공개매각",
+      "sub_organization": "회원사",
+      "announcement_date": "2025-11-25",
+      "announcement_time": "14:00",
+      "total_vehicles": 68,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGGEGE&grCom=GMAM01&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGGEGE&grCom=GMAM01&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGGEGE"
+        ],
+        "grCom": [
+          "GMAM01"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "공공기관",
+      "organization_name": "한국도로공사",
+      "sub_organization": "도공 서울경기본부",
+      "announcement_date": "2025-11-25",
+      "announcement_time": "14:00",
+      "total_vehicles": 1,
+      "result_url": "/views/pub_auction/Pub_CarHW/sisul_BidResult.asp?mode=GMEX03&menuNo=6&NotNo=GMEX032025A43&bidType=2",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHW/sisul_BidResult.asp?mode=GMEX03&menuNo=6&NotNo=GMEX032025A43&bidType=2",
+      "bid_type": "2",
+      "url_params": {
+        "mode": [
+          "GMEX03"
+        ],
+        "menuNo": [
+          "6"
+        ],
+        "NotNo": [
+          "GMEX032025A43"
+        ],
+        "bidType": [
+          "2"
+        ]
+      }
+    },
+    {
+      "organization_type": "공공기관",
+      "organization_name": "한국도로공사",
+      "sub_organization": "도공 강원본부",
+      "announcement_date": "2025-11-25",
+      "announcement_time": "14:00",
+      "total_vehicles": 1,
+      "result_url": "/views/pub_auction/Pub_CarHW/sisul_BidResult.asp?mode=GMEX04&menuNo=6&NotNo=GMEX042025A27&bidType=2",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHW/sisul_BidResult.asp?mode=GMEX04&menuNo=6&NotNo=GMEX042025A27&bidType=2",
+      "bid_type": "2",
+      "url_params": {
+        "mode": [
+          "GMEX04"
+        ],
+        "menuNo": [
+          "6"
+        ],
+        "NotNo": [
+          "GMEX042025A27"
+        ],
+        "bidType": [
+          "2"
+        ]
+      }
+    },
+    {
+      "organization_type": "공공기관",
+      "organization_name": "한국도로공사",
+      "sub_organization": "도공 전북본부",
+      "announcement_date": "2025-11-25",
+      "announcement_time": "14:00",
+      "total_vehicles": 1,
+      "result_url": "/views/pub_auction/Pub_CarHW/sisul_BidResult.asp?mode=GMEX05&menuNo=6&NotNo=GMEX052025A24&bidType=2",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHW/sisul_BidResult.asp?mode=GMEX05&menuNo=6&NotNo=GMEX052025A24&bidType=2",
+      "bid_type": "2",
+      "url_params": {
+        "mode": [
+          "GMEX05"
+        ],
+        "menuNo": [
+          "6"
+        ],
+        "NotNo": [
+          "GMEX052025A24"
+        ],
+        "bidType": [
+          "2"
+        ]
+      }
+    },
+    {
+      "organization_type": "관공서공매(세무)",
+      "organization_name": "서울특별시",
+      "sub_organization": "금천구청",
+      "announcement_date": "2025-11-25",
+      "announcement_time": "14:00",
+      "total_vehicles": 1,
+      "result_url": "/views/pub_auction/Pub_CarInfo/sisul_BidResult.asp?mode=GMSW18&menuNo=6&NotNo=GMSW182025A2049&bidType=3",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarInfo/sisul_BidResult.asp?mode=GMSW18&menuNo=6&NotNo=GMSW182025A2049&bidType=3",
+      "bid_type": "3",
+      "url_params": {
+        "mode": [
+          "GMSW18"
+        ],
+        "menuNo": [
+          "6"
+        ],
+        "NotNo": [
+          "GMSW182025A2049"
+        ],
+        "bidType": [
+          "3"
+        ]
+      }
+    },
+    {
+      "organization_type": "관공서공매(세무)",
+      "organization_name": "충청남도",
+      "sub_organization": "서산시청",
+      "announcement_date": "2025-11-25",
+      "announcement_time": "14:00",
+      "total_vehicles": 1,
+      "result_url": "/views/pub_auction/Pub_CarInfo/sisul_BidResult.asp?mode=GMCN12&menuNo=6&NotNo=GMCN122025A2621&bidType=3",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarInfo/sisul_BidResult.asp?mode=GMCN12&menuNo=6&NotNo=GMCN122025A2621&bidType=3",
+      "bid_type": "3",
+      "url_params": {
+        "mode": [
+          "GMCN12"
+        ],
+        "menuNo": [
+          "6"
+        ],
+        "NotNo": [
+          "GMCN122025A2621"
+        ],
+        "bidType": [
+          "3"
+        ]
+      }
+    },
+    {
+      "organization_type": "장기미반환",
+      "organization_name": "인천광역시(미반환)",
+      "sub_organization": "계양구청",
+      "announcement_date": "2025-11-25",
+      "announcement_time": "14:00",
+      "total_vehicles": 3,
+      "result_url": "/views/pub_auction/Pub_CarMiban/sisul_BidResult.asp?mode=GMIM07&menuNo=6&NotNo=GMIM072025R1550&bidType=5",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarMiban/sisul_BidResult.asp?mode=GMIM07&menuNo=6&NotNo=GMIM072025R1550&bidType=5",
+      "bid_type": "5",
+      "url_params": {
+        "mode": [
+          "GMIM07"
+        ],
+        "menuNo": [
+          "6"
+        ],
+        "NotNo": [
+          "GMIM072025R1550"
+        ],
+        "bidType": [
+          "5"
+        ]
+      }
+    },
+    {
+      "organization_type": "방치",
+      "organization_name": "방치차량",
+      "sub_organization": "대전시 서구청",
+      "announcement_date": "2025-11-25",
+      "announcement_time": "14:00",
+      "total_vehicles": 1,
+      "result_url": "/views/pub_auction/Pub_CarMiban/sisul_BidResult.asp?mode=GBDM01&menuNo=6&NotNo=GBDM012025A6&bidType=5",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarMiban/sisul_BidResult.asp?mode=GBDM01&menuNo=6&NotNo=GBDM012025A6&bidType=5",
+      "bid_type": "5",
+      "url_params": {
+        "mode": [
+          "GBDM01"
+        ],
+        "menuNo": [
+          "6"
+        ],
+        "NotNo": [
+          "GBDM012025A6"
+        ],
+        "bidType": [
+          "5"
+        ]
+      }
+    },
+    {
+      "organization_type": "금융기관",
+      "organization_name": "하나캐피탈",
+      "sub_organization": "하나캐피탈(미래)",
+      "announcement_date": "2025-11-25",
+      "announcement_time": "12:00",
+      "total_vehicles": 4,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBAHN&grCom=GMHN05&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBAHN&grCom=GMHN05&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGBAHN"
+        ],
+        "grCom": [
+          "GMHN05"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "금융기관",
+      "organization_name": "하나캐피탈",
+      "sub_organization": "하나캐피탈(중앙)",
+      "announcement_date": "2025-11-25",
+      "announcement_time": "12:00",
+      "total_vehicles": 3,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBAHN&grCom=GMHN06&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBAHN&grCom=GMHN06&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGBAHN"
+        ],
+        "grCom": [
+          "GMHN06"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "관공서공매(세무)",
+      "organization_name": "충청북도",
+      "sub_organization": "청주시 흥덕구청",
+      "announcement_date": "2025-11-25",
+      "announcement_time": "11:00",
+      "total_vehicles": 1,
+      "result_url": "/views/pub_auction/Pub_CarInfo/sisul_BidResult.asp?mode=GMCB04&menuNo=6&NotNo=GMCB042025A1015&bidType=3",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarInfo/sisul_BidResult.asp?mode=GMCB04&menuNo=6&NotNo=GMCB042025A1015&bidType=3",
+      "bid_type": "3",
+      "url_params": {
+        "mode": [
+          "GMCB04"
+        ],
+        "menuNo": [
+          "6"
+        ],
+        "NotNo": [
+          "GMCB042025A1015"
+        ],
+        "bidType": [
+          "3"
+        ]
+      }
+    },
+    {
+      "organization_type": "금융기관",
+      "organization_name": "BMW파이낸셜",
+      "sub_organization": "BMW파이낸셜",
+      "announcement_date": "2025-11-24",
+      "announcement_time": "16:30",
+      "total_vehicles": 10,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBABM&grCom=GMBM01&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBABM&grCom=GMBM01&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGBABM"
+        ],
+        "grCom": [
+          "GMBM01"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "금융기관",
+      "organization_name": "BMW파이낸셜",
+      "sub_organization": "BMW파이낸셜",
+      "announcement_date": "2025-11-24",
+      "announcement_time": "14:00",
+      "total_vehicles": 5,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBABM&grCom=GMBM01&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBABM&grCom=GMBM01&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGBABM"
+        ],
+        "grCom": [
+          "GMBM01"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "금융기관",
+      "organization_name": "BMW파이낸셜",
+      "sub_organization": "BMW파이낸셜",
+      "announcement_date": "2025-11-24",
+      "announcement_time": "14:00",
+      "total_vehicles": 1,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBABM&grCom=GMBM06&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBABM&grCom=GMBM06&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGBABM"
+        ],
+        "grCom": [
+          "GMBM06"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "금융기관",
+      "organization_name": "토요타파이낸셜",
+      "sub_organization": "토요타파이낸셜",
+      "announcement_date": "2025-11-24",
+      "announcement_time": "14:00",
+      "total_vehicles": 2,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBATY&grCom=GMTY01&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBATY&grCom=GMTY01&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGBATY"
+        ],
+        "grCom": [
+          "GMTY01"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "금융기관",
+      "organization_name": "SK렌터카",
+      "sub_organization": "SK렌터카",
+      "announcement_date": "2025-11-24",
+      "announcement_time": "14:00",
+      "total_vehicles": 30,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBASK&grCom=UPSK02&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBASK&grCom=UPSK02&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGBASK"
+        ],
+        "grCom": [
+          "UPSK02"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "금융기관",
+      "organization_name": "오케이저축은행",
+      "sub_organization": "(주)오케이저축은행",
+      "announcement_date": "2025-11-24",
+      "announcement_time": "14:00",
+      "total_vehicles": 2,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBAOK&grCom=GMOK01&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBAOK&grCom=GMOK01&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGBAOK"
+        ],
+        "grCom": [
+          "GMOK01"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "금융기관",
+      "organization_name": "폭스바겐파이낸셜",
+      "sub_organization": "폭스바겐파이낸셜",
+      "announcement_date": "2025-11-24",
+      "announcement_time": "14:00",
+      "total_vehicles": 1,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBAVW&grCom=GMVW01&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBAVW&grCom=GMVW01&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGBAVW"
+        ],
+        "grCom": [
+          "GMVW01"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "금융기관",
+      "organization_name": "메르세데스벤츠모빌리티코리아(주)",
+      "sub_organization": "메르세데스벤츠모빌리티코리아(주)",
+      "announcement_date": "2025-11-24",
+      "announcement_time": "14:00",
+      "total_vehicles": 2,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBABB&grCom=GMBZ05&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBABB&grCom=GMBZ05&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGBABB"
+        ],
+        "grCom": [
+          "GMBZ05"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "금융기관",
+      "organization_name": "신한신용정보",
+      "sub_organization": "중앙지점",
+      "announcement_date": "2025-11-24",
+      "announcement_time": "14:00",
+      "total_vehicles": 2,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBASI&grCom=GMSI01&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBASI&grCom=GMSI01&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGBASI"
+        ],
+        "grCom": [
+          "GMSI01"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "회원사",
+      "organization_name": "회원사 공개매각",
+      "sub_organization": "회원사",
+      "announcement_date": "2025-11-24",
+      "announcement_time": "14:00",
+      "total_vehicles": 66,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGGEGE&grCom=GMAM01&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGGEGE&grCom=GMAM01&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGGEGE"
+        ],
+        "grCom": [
+          "GMAM01"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "개인",
+      "organization_name": "개인 공개매각",
+      "sub_organization": "개인",
+      "announcement_date": "2025-11-24",
+      "announcement_time": "14:00",
+      "total_vehicles": 1,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGGEGK&grCom=GMGK01&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGGEGK&grCom=GMGK01&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGGEGK"
+        ],
+        "grCom": [
+          "GMGK01"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "관공서공매(세무)",
+      "organization_name": "대전광역시",
+      "sub_organization": "중구청",
+      "announcement_date": "2025-11-24",
+      "announcement_time": "14:00",
+      "total_vehicles": 1,
+      "result_url": "/views/pub_auction/Pub_CarInfo/sisul_BidResult.asp?mode=GMDJ04&menuNo=6&NotNo=GMDJ042025A1569&bidType=3",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarInfo/sisul_BidResult.asp?mode=GMDJ04&menuNo=6&NotNo=GMDJ042025A1569&bidType=3",
+      "bid_type": "3",
+      "url_params": {
+        "mode": [
+          "GMDJ04"
+        ],
+        "menuNo": [
+          "6"
+        ],
+        "NotNo": [
+          "GMDJ042025A1569"
+        ],
+        "bidType": [
+          "3"
+        ]
+      }
+    },
+    {
+      "organization_type": "관공서공매(세무)",
+      "organization_name": "강원도",
+      "sub_organization": "평창군청",
+      "announcement_date": "2025-11-24",
+      "announcement_time": "14:00",
+      "total_vehicles": 1,
+      "result_url": "/views/pub_auction/Pub_CarInfo/sisul_BidResult.asp?mode=GMKW18&menuNo=6&NotNo=GMKW182025A3&bidType=3",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarInfo/sisul_BidResult.asp?mode=GMKW18&menuNo=6&NotNo=GMKW182025A3&bidType=3",
+      "bid_type": "3",
+      "url_params": {
+        "mode": [
+          "GMKW18"
+        ],
+        "menuNo": [
+          "6"
+        ],
+        "NotNo": [
+          "GMKW182025A3"
+        ],
+        "bidType": [
+          "3"
+        ]
+      }
+    },
+    {
+      "organization_type": "금융기관",
+      "organization_name": "하나캐피탈",
+      "sub_organization": "하나캐피탈(미래)",
+      "announcement_date": "2025-11-24",
+      "announcement_time": "12:00",
+      "total_vehicles": 2,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBAHN&grCom=GMHN05&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBAHN&grCom=GMHN05&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGBAHN"
+        ],
+        "grCom": [
+          "GMHN05"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "금융기관",
+      "organization_name": "BMW파이낸셜",
+      "sub_organization": "BMW파이낸셜",
+      "announcement_date": "2025-11-21",
+      "announcement_time": "14:00",
+      "total_vehicles": 9,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBABM&grCom=GMBM01&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBABM&grCom=GMBM01&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGBABM"
+        ],
+        "grCom": [
+          "GMBM01"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "금융기관",
+      "organization_name": "엔비에이치(NBH)캐피탈(주)",
+      "sub_organization": "엔비에이치(NBH)캐피탈(주)",
+      "announcement_date": "2025-11-21",
+      "announcement_time": "14:00",
+      "total_vehicles": 7,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBANB&grCom=GMNBH1&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBANB&grCom=GMNBH1&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGBANB"
+        ],
+        "grCom": [
+          "GMNBH1"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "금융기관",
+      "organization_name": "폭스바겐파이낸셜",
+      "sub_organization": "폭스바겐파이낸셜",
+      "announcement_date": "2025-11-21",
+      "announcement_time": "14:00",
+      "total_vehicles": 5,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBAVW&grCom=GMVW01&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBAVW&grCom=GMVW01&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGBAVW"
+        ],
+        "grCom": [
+          "GMVW01"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "금융기관",
+      "organization_name": "메르세데스-벤츠 파이낸셜 서비스 코리아(주)",
+      "sub_organization": "메르세데스-벤츠 파이낸셜 서비스 코리아(주)",
+      "announcement_date": "2025-11-21",
+      "announcement_time": "14:00",
+      "total_vehicles": 1,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBABZ&grCom=GMBZ01&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBABZ&grCom=GMBZ01&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGBABZ"
+        ],
+        "grCom": [
+          "GMBZ01"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "금융기관",
+      "organization_name": "메르세데스벤츠모빌리티코리아(주)",
+      "sub_organization": "메르세데스벤츠모빌리티코리아(주)",
+      "announcement_date": "2025-11-21",
+      "announcement_time": "14:00",
+      "total_vehicles": 10,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBABB&grCom=GMBZ05&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBABB&grCom=GMBZ05&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGBABB"
+        ],
+        "grCom": [
+          "GMBZ05"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "회원사",
+      "organization_name": "회원사 공개매각",
+      "sub_organization": "회원사",
+      "announcement_date": "2025-11-21",
+      "announcement_time": "14:00",
+      "total_vehicles": 61,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGGEGE&grCom=GMAM01&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGGEGE&grCom=GMAM01&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGGEGE"
+        ],
+        "grCom": [
+          "GMAM01"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "개인",
+      "organization_name": "개인 공개매각",
+      "sub_organization": "개인",
+      "announcement_date": "2025-11-21",
+      "announcement_time": "14:00",
+      "total_vehicles": 1,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGGEGK&grCom=GMGK01&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGGEGK&grCom=GMGK01&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGGEGK"
+        ],
+        "grCom": [
+          "GMGK01"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "금융기관",
+      "organization_name": "KB국민카드",
+      "sub_organization": "KB국민카드",
+      "announcement_date": "2025-11-21",
+      "announcement_time": "14:00",
+      "total_vehicles": 2,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBAKB&grCom=GMKB00&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBAKB&grCom=GMKB00&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGBAKB"
+        ],
+        "grCom": [
+          "GMKB00"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "공공기관",
+      "organization_name": "한국도로공사",
+      "sub_organization": "도공 대구경북본부",
+      "announcement_date": "2025-11-21",
+      "announcement_time": "14:00",
+      "total_vehicles": 5,
+      "result_url": "/views/pub_auction/Pub_CarHW/sisul_BidResult.asp?mode=GMEP00&menuNo=6&NotNo=GMEP002025A8&bidType=2",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHW/sisul_BidResult.asp?mode=GMEP00&menuNo=6&NotNo=GMEP002025A8&bidType=2",
+      "bid_type": "2",
+      "url_params": {
+        "mode": [
+          "GMEP00"
+        ],
+        "menuNo": [
+          "6"
+        ],
+        "NotNo": [
+          "GMEP002025A8"
+        ],
+        "bidType": [
+          "2"
+        ]
+      }
+    },
+    {
+      "organization_type": "관공서공매(세무)",
+      "organization_name": "경기도",
+      "sub_organization": "하남시청",
+      "announcement_date": "2025-11-21",
+      "announcement_time": "14:00",
+      "total_vehicles": 10,
+      "result_url": "/views/pub_auction/Pub_CarInfo/sisul_BidResult.asp?mode=GMKK51&menuNo=6&NotNo=GMKK512025A185&bidType=3",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarInfo/sisul_BidResult.asp?mode=GMKK51&menuNo=6&NotNo=GMKK512025A185&bidType=3",
+      "bid_type": "3",
+      "url_params": {
+        "mode": [
+          "GMKK51"
+        ],
+        "menuNo": [
+          "6"
+        ],
+        "NotNo": [
+          "GMKK512025A185"
+        ],
+        "bidType": [
+          "3"
+        ]
+      }
+    },
+    {
+      "organization_type": "관공서공매(세무)",
+      "organization_name": "경기도",
+      "sub_organization": "용인시 수지구청",
+      "announcement_date": "2025-11-21",
+      "announcement_time": "14:00",
+      "total_vehicles": 1,
+      "result_url": "/views/pub_auction/Pub_CarInfo/sisul_BidResult.asp?mode=GMKK39&menuNo=6&NotNo=GMKK392025A724&bidType=3",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarInfo/sisul_BidResult.asp?mode=GMKK39&menuNo=6&NotNo=GMKK392025A724&bidType=3",
+      "bid_type": "3",
+      "url_params": {
+        "mode": [
+          "GMKK39"
+        ],
+        "menuNo": [
+          "6"
+        ],
+        "NotNo": [
+          "GMKK392025A724"
+        ],
+        "bidType": [
+          "3"
+        ]
+      }
+    },
+    {
+      "organization_type": "금융기관",
+      "organization_name": "하나캐피탈",
+      "sub_organization": "하나캐피탈(중앙)",
+      "announcement_date": "2025-11-21",
+      "announcement_time": "12:00",
+      "total_vehicles": 1,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBAHN&grCom=GMHN06&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBAHN&grCom=GMHN06&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGBAHN"
+        ],
+        "grCom": [
+          "GMHN06"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "금융기관",
+      "organization_name": "하나캐피탈",
+      "sub_organization": "하나캐피탈(미래)",
+      "announcement_date": "2025-11-21",
+      "announcement_time": "12:00",
+      "total_vehicles": 1,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBAHN&grCom=GMHN05&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBAHN&grCom=GMHN05&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGBAHN"
+        ],
+        "grCom": [
+          "GMHN05"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "관공서공매(세무)",
+      "organization_name": "부산광역시",
+      "sub_organization": "사하구청",
+      "announcement_date": "2025-11-21",
+      "announcement_time": "10:00",
+      "total_vehicles": 1,
+      "result_url": "/views/pub_auction/Pub_CarInfo/sisul_BidResult.asp?mode=GMBS04&menuNo=6&NotNo=GMBS042025A1359&bidType=3",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarInfo/sisul_BidResult.asp?mode=GMBS04&menuNo=6&NotNo=GMBS042025A1359&bidType=3",
+      "bid_type": "3",
+      "url_params": {
+        "mode": [
+          "GMBS04"
+        ],
+        "menuNo": [
+          "6"
+        ],
+        "NotNo": [
+          "GMBS042025A1359"
+        ],
+        "bidType": [
+          "3"
+        ]
+      }
+    },
+    {
+      "organization_type": "금융기관",
+      "organization_name": "BMW파이낸셜",
+      "sub_organization": "BMW파이낸셜",
+      "announcement_date": "2025-11-20",
+      "announcement_time": "14:00",
+      "total_vehicles": 1,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBABM&grCom=GMBM06&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBABM&grCom=GMBM06&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGBABM"
+        ],
+        "grCom": [
+          "GMBM06"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "금융기관",
+      "organization_name": "BMW파이낸셜",
+      "sub_organization": "BMW파이낸셜",
+      "announcement_date": "2025-11-20",
+      "announcement_time": "14:00",
+      "total_vehicles": 5,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBABM&grCom=GMBM01&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBABM&grCom=GMBM01&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGBABM"
+        ],
+        "grCom": [
+          "GMBM01"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "금융기관",
+      "organization_name": "메르세데스-벤츠 파이낸셜 서비스 코리아(주)",
+      "sub_organization": "메르세데스-벤츠 파이낸셜 서비스 코리아(주)",
+      "announcement_date": "2025-11-20",
+      "announcement_time": "14:00",
+      "total_vehicles": 1,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBABZ&grCom=GMBZ01&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBABZ&grCom=GMBZ01&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGBABZ"
+        ],
+        "grCom": [
+          "GMBZ01"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "금융기관",
+      "organization_name": "메르세데스-벤츠 파이낸셜 서비스 코리아(주)",
+      "sub_organization": "메르세데스-벤츠 파이낸셜 서비스 코리아(주)",
+      "announcement_date": "2025-11-20",
+      "announcement_time": "14:00",
+      "total_vehicles": 1,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBABZ&grCom=GMBZ09&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBABZ&grCom=GMBZ09&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGBABZ"
+        ],
+        "grCom": [
+          "GMBZ09"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "회원사",
+      "organization_name": "회원사 공개매각",
+      "sub_organization": "회원사",
+      "announcement_date": "2025-11-20",
+      "announcement_time": "14:00",
+      "total_vehicles": 55,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGGEGE&grCom=GMAM01&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGGEGE&grCom=GMAM01&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGGEGE"
+        ],
+        "grCom": [
+          "GMAM01"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "관공서공매(세무)",
+      "organization_name": "광주광역시",
+      "sub_organization": "광주서구청",
+      "announcement_date": "2025-11-20",
+      "announcement_time": "14:00",
+      "total_vehicles": 1,
+      "result_url": "/views/pub_auction/Pub_CarInfo/sisul_BidResult.asp?mode=GMKJ06&menuNo=6&NotNo=GMKJ062025A2213&bidType=3",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarInfo/sisul_BidResult.asp?mode=GMKJ06&menuNo=6&NotNo=GMKJ062025A2213&bidType=3",
+      "bid_type": "3",
+      "url_params": {
+        "mode": [
+          "GMKJ06"
+        ],
+        "menuNo": [
+          "6"
+        ],
+        "NotNo": [
+          "GMKJ062025A2213"
+        ],
+        "bidType": [
+          "3"
+        ]
+      }
+    },
+    {
+      "organization_type": "관공서공매(세무)",
+      "organization_name": "충청북도",
+      "sub_organization": "청주시청",
+      "announcement_date": "2025-11-20",
+      "announcement_time": "14:00",
+      "total_vehicles": 1,
+      "result_url": "/views/pub_auction/Pub_CarInfo/sisul_BidResult.asp?mode=GMCB07&menuNo=6&NotNo=GMCB072025A20779&bidType=3",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarInfo/sisul_BidResult.asp?mode=GMCB07&menuNo=6&NotNo=GMCB072025A20779&bidType=3",
+      "bid_type": "3",
+      "url_params": {
+        "mode": [
+          "GMCB07"
+        ],
+        "menuNo": [
+          "6"
+        ],
+        "NotNo": [
+          "GMCB072025A20779"
+        ],
+        "bidType": [
+          "3"
+        ]
+      }
+    },
+    {
+      "organization_type": "금융기관",
+      "organization_name": "하나캐피탈",
+      "sub_organization": "하나캐피탈(미래)",
+      "announcement_date": "2025-11-20",
+      "announcement_time": "12:00",
+      "total_vehicles": 1,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBAHN&grCom=GMHN05&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBAHN&grCom=GMHN05&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGBAHN"
+        ],
+        "grCom": [
+          "GMHN05"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "검찰청/경찰청",
+      "organization_name": "압수(경찰청)",
+      "sub_organization": "서울특별시경찰청(압수)",
+      "announcement_date": "2025-11-19",
+      "announcement_time": "14:00",
+      "total_vehicles": 1,
+      "result_url": "/views/pub_auction/Pub_CarHW/sisul_BidResult.asp?mode=GMPL1S&menuNo=6&NotNo=GMPL1S2025A3&bidType=6",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHW/sisul_BidResult.asp?mode=GMPL1S&menuNo=6&NotNo=GMPL1S2025A3&bidType=6",
+      "bid_type": "6",
+      "url_params": {
+        "mode": [
+          "GMPL1S"
+        ],
+        "menuNo": [
+          "6"
+        ],
+        "NotNo": [
+          "GMPL1S2025A3"
+        ],
+        "bidType": [
+          "6"
+        ]
+      }
+    },
+    {
+      "organization_type": "검찰청/경찰청",
+      "organization_name": "압수(경찰청)",
+      "sub_organization": "인천 남동경찰서(압수)",
+      "announcement_date": "2025-11-19",
+      "announcement_time": "14:00",
+      "total_vehicles": 1,
+      "result_url": "/views/pub_auction/Pub_CarHW/sisul_BidResult.asp?mode=GMPLD9&menuNo=6&NotNo=GMPLD92025A1&bidType=6",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHW/sisul_BidResult.asp?mode=GMPLD9&menuNo=6&NotNo=GMPLD92025A1&bidType=6",
+      "bid_type": "6",
+      "url_params": {
+        "mode": [
+          "GMPLD9"
+        ],
+        "menuNo": [
+          "6"
+        ],
+        "NotNo": [
+          "GMPLD92025A1"
+        ],
+        "bidType": [
+          "6"
+        ]
+      }
+    },
+    {
+      "organization_type": "검찰청/경찰청",
+      "organization_name": "압수(경찰청)",
+      "sub_organization": "부산 영도경찰서(압수)",
+      "announcement_date": "2025-11-19",
+      "announcement_time": "14:00",
+      "total_vehicles": 1,
+      "result_url": "/views/pub_auction/Pub_CarHW/sisul_BidResult.asp?mode=GMPZ71&menuNo=6&NotNo=GMPZ712025A1&bidType=6",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHW/sisul_BidResult.asp?mode=GMPZ71&menuNo=6&NotNo=GMPZ712025A1&bidType=6",
+      "bid_type": "6",
+      "url_params": {
+        "mode": [
+          "GMPZ71"
+        ],
+        "menuNo": [
+          "6"
+        ],
+        "NotNo": [
+          "GMPZ712025A1"
+        ],
+        "bidType": [
+          "6"
+        ]
+      }
+    },
+    {
+      "organization_type": "금융기관",
+      "organization_name": "신한카드",
+      "sub_organization": "미래광주(비)",
+      "announcement_date": "2025-11-19",
+      "announcement_time": "14:00",
+      "total_vehicles": 1,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBALG&grCom=GMLG70&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBALG&grCom=GMLG70&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGBALG"
+        ],
+        "grCom": [
+          "GMLG70"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "금융기관",
+      "organization_name": "BMW파이낸셜",
+      "sub_organization": "BMW파이낸셜",
+      "announcement_date": "2025-11-19",
+      "announcement_time": "14:00",
+      "total_vehicles": 8,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBABM&grCom=GMBM01&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBABM&grCom=GMBM01&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGBABM"
+        ],
+        "grCom": [
+          "GMBM01"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "금융기관",
+      "organization_name": "BMW파이낸셜",
+      "sub_organization": "BMW파이낸셜",
+      "announcement_date": "2025-11-19",
+      "announcement_time": "14:00",
+      "total_vehicles": 1,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBABM&grCom=GMBM06&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBABM&grCom=GMBM06&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGBABM"
+        ],
+        "grCom": [
+          "GMBM06"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "금융기관",
+      "organization_name": "토요타파이낸셜",
+      "sub_organization": "토요타파이낸셜",
+      "announcement_date": "2025-11-19",
+      "announcement_time": "14:00",
+      "total_vehicles": 3,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBATY&grCom=GMTY01&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBATY&grCom=GMTY01&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGBATY"
+        ],
+        "grCom": [
+          "GMTY01"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "금융기관",
+      "organization_name": "오케이저축은행",
+      "sub_organization": "(주)오케이저축은행",
+      "announcement_date": "2025-11-19",
+      "announcement_time": "14:00",
+      "total_vehicles": 2,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBAOK&grCom=GMOK01&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBAOK&grCom=GMOK01&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGBAOK"
+        ],
+        "grCom": [
+          "GMOK01"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "금융기관",
+      "organization_name": "신한신용정보",
+      "sub_organization": "천안지점",
+      "announcement_date": "2025-11-19",
+      "announcement_time": "14:00",
+      "total_vehicles": 1,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBASI&grCom=GMSI20&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBASI&grCom=GMSI20&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGBASI"
+        ],
+        "grCom": [
+          "GMSI20"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "회원사",
+      "organization_name": "회원사 공개매각",
+      "sub_organization": "회원사",
+      "announcement_date": "2025-11-19",
+      "announcement_time": "14:00",
+      "total_vehicles": 62,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGGEGE&grCom=GMAM01&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGGEGE&grCom=GMAM01&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGGEGE"
+        ],
+        "grCom": [
+          "GMAM01"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "금융기관",
+      "organization_name": "KB국민카드",
+      "sub_organization": "KB국민카드",
+      "announcement_date": "2025-11-19",
+      "announcement_time": "14:00",
+      "total_vehicles": 3,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBAKB&grCom=GMKB00&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBAKB&grCom=GMKB00&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGBAKB"
+        ],
+        "grCom": [
+          "GMKB00"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "검찰청/경찰청",
+      "organization_name": "검찰청(과태료)",
+      "sub_organization": "춘천지방검찰청",
+      "announcement_date": "2025-11-19",
+      "announcement_time": "14:00",
+      "total_vehicles": 1,
+      "result_url": "/views/pub_auction/Pub_CarHW/sisul_BidResult.asp?mode=GMSP00&menuNo=6&NotNo=GMSP002025A2&bidType=6",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHW/sisul_BidResult.asp?mode=GMSP00&menuNo=6&NotNo=GMSP002025A2&bidType=6",
+      "bid_type": "6",
+      "url_params": {
+        "mode": [
+          "GMSP00"
+        ],
+        "menuNo": [
+          "6"
+        ],
+        "NotNo": [
+          "GMSP002025A2"
+        ],
+        "bidType": [
+          "6"
+        ]
+      }
+    },
+    {
+      "organization_type": "관공서공매(세무)",
+      "organization_name": "서울특별시",
+      "sub_organization": "서대문구청",
+      "announcement_date": "2025-11-19",
+      "announcement_time": "14:00",
+      "total_vehicles": 2,
+      "result_url": "/views/pub_auction/Pub_CarInfo/sisul_BidResult.asp?mode=GMSW13&menuNo=6&NotNo=GMSW132025A1368&bidType=3",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarInfo/sisul_BidResult.asp?mode=GMSW13&menuNo=6&NotNo=GMSW132025A1368&bidType=3",
+      "bid_type": "3",
+      "url_params": {
+        "mode": [
+          "GMSW13"
+        ],
+        "menuNo": [
+          "6"
+        ],
+        "NotNo": [
+          "GMSW132025A1368"
+        ],
+        "bidType": [
+          "3"
+        ]
+      }
+    },
+    {
+      "organization_type": "관공서공매(세무)",
+      "organization_name": "경기도",
+      "sub_organization": "의왕시청",
+      "announcement_date": "2025-11-19",
+      "announcement_time": "14:00",
+      "total_vehicles": 1,
+      "result_url": "/views/pub_auction/Pub_CarInfo/sisul_BidResult.asp?mode=GMKK22&menuNo=6&NotNo=GMKK222025A1600&bidType=3",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarInfo/sisul_BidResult.asp?mode=GMKK22&menuNo=6&NotNo=GMKK222025A1600&bidType=3",
+      "bid_type": "3",
+      "url_params": {
+        "mode": [
+          "GMKK22"
+        ],
+        "menuNo": [
+          "6"
+        ],
+        "NotNo": [
+          "GMKK222025A1600"
+        ],
+        "bidType": [
+          "3"
+        ]
+      }
+    },
+    {
+      "organization_type": "관공서공매(세무)",
+      "organization_name": "전라남도",
+      "sub_organization": "목포시청",
+      "announcement_date": "2025-11-19",
+      "announcement_time": "14:00",
+      "total_vehicles": 5,
+      "result_url": "/views/pub_auction/Pub_CarInfo/sisul_BidResult.asp?mode=GMJN02&menuNo=6&NotNo=GMJN022025A1492&bidType=3",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarInfo/sisul_BidResult.asp?mode=GMJN02&menuNo=6&NotNo=GMJN022025A1492&bidType=3",
+      "bid_type": "3",
+      "url_params": {
+        "mode": [
+          "GMJN02"
+        ],
+        "menuNo": [
+          "6"
+        ],
+        "NotNo": [
+          "GMJN022025A1492"
+        ],
+        "bidType": [
+          "3"
+        ]
+      }
+    },
+    {
+      "organization_type": "관공서공매(세무)",
+      "organization_name": "경상남도",
+      "sub_organization": "창원시 진해구청",
+      "announcement_date": "2025-11-19",
+      "announcement_time": "14:00",
+      "total_vehicles": 2,
+      "result_url": "/views/pub_auction/Pub_CarInfo/sisul_BidResult.asp?mode=GMKN09&menuNo=6&NotNo=GMKN092025A638&bidType=3",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarInfo/sisul_BidResult.asp?mode=GMKN09&menuNo=6&NotNo=GMKN092025A638&bidType=3",
+      "bid_type": "3",
+      "url_params": {
+        "mode": [
+          "GMKN09"
+        ],
+        "menuNo": [
+          "6"
+        ],
+        "NotNo": [
+          "GMKN092025A638"
+        ],
+        "bidType": [
+          "3"
+        ]
+      }
+    },
+    {
+      "organization_type": "금융기관",
+      "organization_name": "하나캐피탈",
+      "sub_organization": "하나캐피탈(중앙)",
+      "announcement_date": "2025-11-19",
+      "announcement_time": "12:00",
+      "total_vehicles": 3,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBAHN&grCom=GMHN06&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBAHN&grCom=GMHN06&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGBAHN"
+        ],
+        "grCom": [
+          "GMHN06"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "금융기관",
+      "organization_name": "BMW파이낸셜",
+      "sub_organization": "BMW파이낸셜",
+      "announcement_date": "2025-11-18",
+      "announcement_time": "14:00",
+      "total_vehicles": 5,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBABM&grCom=GMBM01&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBABM&grCom=GMBM01&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGBABM"
+        ],
+        "grCom": [
+          "GMBM01"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "금융기관",
+      "organization_name": "BMW파이낸셜",
+      "sub_organization": "BMW파이낸셜",
+      "announcement_date": "2025-11-18",
+      "announcement_time": "14:00",
+      "total_vehicles": 3,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBABM&grCom=GMBM06&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBABM&grCom=GMBM06&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGBABM"
+        ],
+        "grCom": [
+          "GMBM06"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "금융기관",
+      "organization_name": "오케이저축은행",
+      "sub_organization": "(주)오케이저축은행",
+      "announcement_date": "2025-11-18",
+      "announcement_time": "14:00",
+      "total_vehicles": 1,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBAOK&grCom=GMOK01&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBAOK&grCom=GMOK01&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGBAOK"
+        ],
+        "grCom": [
+          "GMOK01"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "금융기관",
+      "organization_name": "폭스바겐파이낸셜",
+      "sub_organization": "폭스바겐파이낸셜",
+      "announcement_date": "2025-11-18",
+      "announcement_time": "14:00",
+      "total_vehicles": 2,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBAVW&grCom=GMVW01&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBAVW&grCom=GMVW01&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGBAVW"
+        ],
+        "grCom": [
+          "GMVW01"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "금융기관",
+      "organization_name": "메르세데스-벤츠 파이낸셜 서비스 코리아(주)",
+      "sub_organization": "메르세데스-벤츠 파이낸셜 서비스 코리아(주)",
+      "announcement_date": "2025-11-18",
+      "announcement_time": "14:00",
+      "total_vehicles": 1,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBABZ&grCom=GMBZ01&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBABZ&grCom=GMBZ01&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGBABZ"
+        ],
+        "grCom": [
+          "GMBZ01"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "금융기관",
+      "organization_name": "메르세데스벤츠모빌리티코리아(주)",
+      "sub_organization": "메르세데스벤츠모빌리티코리아(주)",
+      "announcement_date": "2025-11-18",
+      "announcement_time": "14:00",
+      "total_vehicles": 15,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBABB&grCom=GMBZ05&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBABB&grCom=GMBZ05&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGBABB"
+        ],
+        "grCom": [
+          "GMBZ05"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "회원사",
+      "organization_name": "회원사 공개매각",
+      "sub_organization": "회원사",
+      "announcement_date": "2025-11-18",
+      "announcement_time": "14:00",
+      "total_vehicles": 52,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGGEGE&grCom=GMAM01&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGGEGE&grCom=GMAM01&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGGEGE"
+        ],
+        "grCom": [
+          "GMAM01"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "관공서공매(세무)",
+      "organization_name": "경기도",
+      "sub_organization": "오산시청",
+      "announcement_date": "2025-11-18",
+      "announcement_time": "14:00",
+      "total_vehicles": 4,
+      "result_url": "/views/pub_auction/Pub_CarInfo/sisul_BidResult.asp?mode=GMKK44&menuNo=6&NotNo=GMKK442025A1602&bidType=3",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarInfo/sisul_BidResult.asp?mode=GMKK44&menuNo=6&NotNo=GMKK442025A1602&bidType=3",
+      "bid_type": "3",
+      "url_params": {
+        "mode": [
+          "GMKK44"
+        ],
+        "menuNo": [
+          "6"
+        ],
+        "NotNo": [
+          "GMKK442025A1602"
+        ],
+        "bidType": [
+          "3"
+        ]
+      }
+    },
+    {
+      "organization_type": "관공서공매(세무)",
+      "organization_name": "경기도",
+      "sub_organization": "평택시 송탄출장소",
+      "announcement_date": "2025-11-18",
+      "announcement_time": "14:00",
+      "total_vehicles": 3,
+      "result_url": "/views/pub_auction/Pub_CarInfo/sisul_BidResult.asp?mode=GMKK08&menuNo=6&NotNo=GMKK082025A103&bidType=3",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarInfo/sisul_BidResult.asp?mode=GMKK08&menuNo=6&NotNo=GMKK082025A103&bidType=3",
+      "bid_type": "3",
+      "url_params": {
+        "mode": [
+          "GMKK08"
+        ],
+        "menuNo": [
+          "6"
+        ],
+        "NotNo": [
+          "GMKK082025A103"
+        ],
+        "bidType": [
+          "3"
+        ]
+      }
+    },
+    {
+      "organization_type": "관공서공매(세무)",
+      "organization_name": "광주광역시",
+      "sub_organization": "광주북구청",
+      "announcement_date": "2025-11-18",
+      "announcement_time": "14:00",
+      "total_vehicles": 1,
+      "result_url": "/views/pub_auction/Pub_CarInfo/sisul_BidResult.asp?mode=GMKJ07&menuNo=6&NotNo=GMKJ072025A1809&bidType=3",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarInfo/sisul_BidResult.asp?mode=GMKJ07&menuNo=6&NotNo=GMKJ072025A1809&bidType=3",
+      "bid_type": "3",
+      "url_params": {
+        "mode": [
+          "GMKJ07"
+        ],
+        "menuNo": [
+          "6"
+        ],
+        "NotNo": [
+          "GMKJ072025A1809"
+        ],
+        "bidType": [
+          "3"
+        ]
+      }
+    },
+    {
+      "organization_type": "관공서공매(세무)",
+      "organization_name": "대전광역시",
+      "sub_organization": "대덕구청",
+      "announcement_date": "2025-11-18",
+      "announcement_time": "14:00",
+      "total_vehicles": 1,
+      "result_url": "/views/pub_auction/Pub_CarInfo/sisul_BidResult.asp?mode=GMDJ03&menuNo=6&NotNo=GMDJ032025A1117&bidType=3",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarInfo/sisul_BidResult.asp?mode=GMDJ03&menuNo=6&NotNo=GMDJ032025A1117&bidType=3",
+      "bid_type": "3",
+      "url_params": {
+        "mode": [
+          "GMDJ03"
+        ],
+        "menuNo": [
+          "6"
+        ],
+        "NotNo": [
+          "GMDJ032025A1117"
+        ],
+        "bidType": [
+          "3"
+        ]
+      }
+    },
+    {
+      "organization_type": "관공서공매(세무)",
+      "organization_name": "전라남도",
+      "sub_organization": "완도군청",
+      "announcement_date": "2025-11-18",
+      "announcement_time": "14:00",
+      "total_vehicles": 2,
+      "result_url": "/views/pub_auction/Pub_CarInfo/sisul_BidResult.asp?mode=GMJN41&menuNo=6&NotNo=GMJN412025A1102&bidType=3",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarInfo/sisul_BidResult.asp?mode=GMJN41&menuNo=6&NotNo=GMJN412025A1102&bidType=3",
+      "bid_type": "3",
+      "url_params": {
+        "mode": [
+          "GMJN41"
+        ],
+        "menuNo": [
+          "6"
+        ],
+        "NotNo": [
+          "GMJN412025A1102"
+        ],
+        "bidType": [
+          "3"
+        ]
+      }
+    },
+    {
+      "organization_type": "관공서공매(세무)",
+      "organization_name": "전라북도",
+      "sub_organization": "전주시 덕진구청",
+      "announcement_date": "2025-11-18",
+      "announcement_time": "14:00",
+      "total_vehicles": 1,
+      "result_url": "/views/pub_auction/Pub_CarInfo/sisul_BidResult.asp?mode=GMJB01&menuNo=6&NotNo=GMJB012025A1010&bidType=3",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarInfo/sisul_BidResult.asp?mode=GMJB01&menuNo=6&NotNo=GMJB012025A1010&bidType=3",
+      "bid_type": "3",
+      "url_params": {
+        "mode": [
+          "GMJB01"
+        ],
+        "menuNo": [
+          "6"
+        ],
+        "NotNo": [
+          "GMJB012025A1010"
+        ],
+        "bidType": [
+          "3"
+        ]
+      }
+    },
+    {
+      "organization_type": "장기미반환",
+      "organization_name": "인천광역시(미반환)",
+      "sub_organization": "연수구청",
+      "announcement_date": "2025-11-18",
+      "announcement_time": "14:00",
+      "total_vehicles": 20,
+      "result_url": "/views/pub_auction/Pub_CarMiban/sisul_BidResult.asp?mode=GMIM10&menuNo=6&NotNo=GMIM102025A1492&bidType=5",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarMiban/sisul_BidResult.asp?mode=GMIM10&menuNo=6&NotNo=GMIM102025A1492&bidType=5",
+      "bid_type": "5",
+      "url_params": {
+        "mode": [
+          "GMIM10"
+        ],
+        "menuNo": [
+          "6"
+        ],
+        "NotNo": [
+          "GMIM102025A1492"
+        ],
+        "bidType": [
+          "5"
+        ]
+      }
+    },
+    {
+      "organization_type": "관공서공매(세무)",
+      "organization_name": "전라남도",
+      "sub_organization": "광양시청",
+      "announcement_date": "2025-11-18",
+      "announcement_time": "13:00",
+      "total_vehicles": 6,
+      "result_url": "/views/pub_auction/Pub_CarInfo/sisul_BidResult.asp?mode=GMJN03&menuNo=6&NotNo=GMJN032025A2412&bidType=3",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarInfo/sisul_BidResult.asp?mode=GMJN03&menuNo=6&NotNo=GMJN032025A2412&bidType=3",
+      "bid_type": "3",
+      "url_params": {
+        "mode": [
+          "GMJN03"
+        ],
+        "menuNo": [
+          "6"
+        ],
+        "NotNo": [
+          "GMJN032025A2412"
+        ],
+        "bidType": [
+          "3"
+        ]
+      }
+    },
+    {
+      "organization_type": "관공서공매(세무)",
+      "organization_name": "충청북도",
+      "sub_organization": "청주시 서원구청",
+      "announcement_date": "2025-11-18",
+      "announcement_time": "13:00",
+      "total_vehicles": 1,
+      "result_url": "/views/pub_auction/Pub_CarInfo/sisul_BidResult.asp?mode=GMCB12&menuNo=6&NotNo=GMCB122025A789&bidType=3",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarInfo/sisul_BidResult.asp?mode=GMCB12&menuNo=6&NotNo=GMCB122025A789&bidType=3",
+      "bid_type": "3",
+      "url_params": {
+        "mode": [
+          "GMCB12"
+        ],
+        "menuNo": [
+          "6"
+        ],
+        "NotNo": [
+          "GMCB122025A789"
+        ],
+        "bidType": [
+          "3"
+        ]
+      }
+    },
+    {
+      "organization_type": "금융기관",
+      "organization_name": "하나캐피탈",
+      "sub_organization": "하나캐피탈",
+      "announcement_date": "2025-11-18",
+      "announcement_time": "12:00",
+      "total_vehicles": 1,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBAHN&grCom=GMHN04&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBAHN&grCom=GMHN04&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGBAHN"
+        ],
+        "grCom": [
+          "GMHN04"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "관공서공매(세무)",
+      "organization_name": "강원도",
+      "sub_organization": "원주시청",
+      "announcement_date": "2025-11-18",
+      "announcement_time": "10:00",
+      "total_vehicles": 2,
+      "result_url": "/views/pub_auction/Pub_CarInfo/sisul_BidResult.asp?mode=GMKW08&menuNo=6&NotNo=GMKW082025A2576&bidType=3",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarInfo/sisul_BidResult.asp?mode=GMKW08&menuNo=6&NotNo=GMKW082025A2576&bidType=3",
+      "bid_type": "3",
+      "url_params": {
+        "mode": [
+          "GMKW08"
+        ],
+        "menuNo": [
+          "6"
+        ],
+        "NotNo": [
+          "GMKW082025A2576"
+        ],
+        "bidType": [
+          "3"
+        ]
+      }
+    },
+    {
+      "organization_type": "금융기관",
+      "organization_name": "신한카드",
+      "sub_organization": "미래광주(비)",
+      "announcement_date": "2025-11-17",
+      "announcement_time": "14:00",
+      "total_vehicles": 1,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBALG&grCom=GMLG70&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBALG&grCom=GMLG70&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGBALG"
+        ],
+        "grCom": [
+          "GMLG70"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "금융기관",
+      "organization_name": "BMW파이낸셜",
+      "sub_organization": "BMW파이낸셜",
+      "announcement_date": "2025-11-17",
+      "announcement_time": "14:00",
+      "total_vehicles": 7,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBABM&grCom=GMBM01&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBABM&grCom=GMBM01&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGBABM"
+        ],
+        "grCom": [
+          "GMBM01"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "금융기관",
+      "organization_name": "토요타파이낸셜",
+      "sub_organization": "토요타파이낸셜",
+      "announcement_date": "2025-11-17",
+      "announcement_time": "14:00",
+      "total_vehicles": 3,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBATY&grCom=GMTY01&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBATY&grCom=GMTY01&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGBATY"
+        ],
+        "grCom": [
+          "GMTY01"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "금융기관",
+      "organization_name": "SK렌터카",
+      "sub_organization": "SK렌터카",
+      "announcement_date": "2025-11-17",
+      "announcement_time": "14:00",
+      "total_vehicles": 30,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBASK&grCom=UPSK02&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBASK&grCom=UPSK02&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGBASK"
+        ],
+        "grCom": [
+          "UPSK02"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "금융기관",
+      "organization_name": "메르세데스-벤츠 파이낸셜 서비스 코리아(주)",
+      "sub_organization": "메르세데스-벤츠 파이낸셜 서비스 코리아(주)",
+      "announcement_date": "2025-11-17",
+      "announcement_time": "14:00",
+      "total_vehicles": 1,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBABZ&grCom=GMBZ01&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBABZ&grCom=GMBZ01&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGBABZ"
+        ],
+        "grCom": [
+          "GMBZ01"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "금융기관",
+      "organization_name": "신한신용정보",
+      "sub_organization": "천안지점",
+      "announcement_date": "2025-11-17",
+      "announcement_time": "14:00",
+      "total_vehicles": 1,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBASI&grCom=GMSI20&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBASI&grCom=GMSI20&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGBASI"
+        ],
+        "grCom": [
+          "GMSI20"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "회원사",
+      "organization_name": "회원사 공개매각",
+      "sub_organization": "회원사",
+      "announcement_date": "2025-11-17",
+      "announcement_time": "14:00",
+      "total_vehicles": 62,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGGEGE&grCom=GMAM01&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGGEGE&grCom=GMAM01&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGGEGE"
+        ],
+        "grCom": [
+          "GMAM01"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "금융기관",
+      "organization_name": "KB국민카드",
+      "sub_organization": "KB국민카드",
+      "announcement_date": "2025-11-17",
+      "announcement_time": "14:00",
+      "total_vehicles": 1,
+      "result_url": "/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBAKB&grCom=GMKB00&window=ok&bidType=1",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarHalbu/sisul_total_view.asp?son2=1&grOrg=BGBAKB&grCom=GMKB00&window=ok&bidType=1",
+      "bid_type": "1",
+      "url_params": {
+        "son2": [
+          "1"
+        ],
+        "grOrg": [
+          "BGBAKB"
+        ],
+        "grCom": [
+          "GMKB00"
+        ],
+        "window": [
+          "ok"
+        ],
+        "bidType": [
+          "1"
+        ]
+      }
+    },
+    {
+      "organization_type": "관공서공매(세무)",
+      "organization_name": "서울특별시",
+      "sub_organization": "영등포구청",
+      "announcement_date": "2025-11-17",
+      "announcement_time": "14:00",
+      "total_vehicles": 2,
+      "result_url": "/views/pub_auction/Pub_CarInfo/sisul_BidResult.asp?mode=GMSW19&menuNo=6&NotNo=GMSW192025A2029&bidType=3",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarInfo/sisul_BidResult.asp?mode=GMSW19&menuNo=6&NotNo=GMSW192025A2029&bidType=3",
+      "bid_type": "3",
+      "url_params": {
+        "mode": [
+          "GMSW19"
+        ],
+        "menuNo": [
+          "6"
+        ],
+        "NotNo": [
+          "GMSW192025A2029"
+        ],
+        "bidType": [
+          "3"
+        ]
+      }
+    },
+    {
+      "organization_type": "관공서공매(세외)",
+      "organization_name": "경기도",
+      "sub_organization": "고양시청(세외)",
+      "announcement_date": "2025-11-17",
+      "announcement_time": "14:00",
+      "total_vehicles": 6,
+      "result_url": "/views/pub_auction/Pub_CarInfo/sisul_BidResult.asp?mode=GMKE33&menuNo=6&NotNo=GMKE332025A2348&bidType=4",
+      "full_result_url": "https://www.automart.co.kr/views/pub_auction/Pub_CarInfo/sisul_BidResult.asp?mode=GMKE33&menuNo=6&NotNo=GMKE332025A2348&bidType=4",
+      "bid_type": "4",
+      "url_params": {
+        "mode": [
+          "GMKE33"
+        ],
+        "menuNo": [
+          "6"
+        ],
+        "NotNo": [
+          "GMKE332025A2348"
+        ],
+        "bidType": [
+          "4"
+        ]
+      }
+    }
+  ]
+}
