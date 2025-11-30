@@ -11,25 +11,20 @@ const BidCandidateRowStatusBadge = ({
   const status = getOpportunityStatus(errorRate);
   
   const sizeClasses = {
-    sm: 'px-2 py-1 text-xs',
-    md: 'px-3 py-1.5 text-sm'
+    sm: 'px-1.5 py-0.5 text-xs font-medium whitespace-nowrap',
+    md: 'px-2 py-1 text-sm font-medium whitespace-nowrap'
   };
   
-  const baseClasses = `inline-flex items-center gap-1 font-medium rounded-full ${sizeClasses[size]} ${status.bgColor} ${status.textColor} ${className}`;
+  const baseClasses = `inline-flex items-center gap-1 rounded-md ${sizeClasses[size]} ${status.bgColor} ${status.textColor} ${className}`;
   
   return (
     <span className={baseClasses}>
       {showIcon && (
-        <span className="flex-shrink-0">
+        <span className="flex-shrink-0 text-xs leading-none">
           {status.icon}
         </span>
       )}
-      <span>{status.label}</span>
-      {direction && (
-        <span className="text-xs opacity-75">
-          ({direction === 'over' ? '초과' : '미달'})
-        </span>
-      )}
+      <span className="leading-none whitespace-nowrap">{status.label}</span>
     </span>
   );
 };

@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import { X } from 'lucide-react';
 import ModelPerformanceCard from './ModelPerformanceCard';
 import VehicleSummaryCard from './VehicleSummaryCard';
@@ -11,6 +11,20 @@ const BidCandidateDetailPanel = ({
   onClose,
   position = 'right'
 }) => {
+  // ESC 키로 모달 닫기
+  useEffect(() => {
+    const handleKeyDown = (e) => {
+      if (e.key === 'Escape') {
+        onClose();
+      }
+    };
+
+    if (isOpen) {
+      document.addEventListener('keydown', handleKeyDown);
+      return () => document.removeEventListener('keydown', handleKeyDown);
+    }
+  }, [isOpen, onClose]);
+
   if (!isOpen || !vehicle) return null;
 
   const panelClasses = `

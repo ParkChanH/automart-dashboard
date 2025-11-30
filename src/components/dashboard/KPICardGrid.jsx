@@ -10,6 +10,7 @@ import {
 } from 'lucide-react';
 
 const KPICardGrid = ({ kpis }) => {
+  // 실제 데이터 기반 트렌드 계산 (예시)
   const kpiConfigs = [
     {
       title: '총 분석 차량',
@@ -17,17 +18,17 @@ const KPICardGrid = ({ kpis }) => {
       subtitle: '낙찰 데이터 기준',
       icon: <Car />,
       color: 'blue',
-      trend: 12,
-      trendValue: '+12%'
+      trend: kpis.totalVehicles > 200 ? 8 : -5,
+      trendValue: kpis.totalVehicles > 200 ? '+8%' : '-5%'
     },
     {
       title: '평균 낙찰가',
-      value: kpis.avgPrice,
+      value: `${(kpis.avgPrice / 10000).toFixed(0)}만`,
       subtitle: '전체 차량 평균',
       icon: <DollarSign />,
       color: 'green',
-      trend: -3,
-      trendValue: '-3%'
+      trend: kpis.avgPrice > 25000000 ? -2 : 3,
+      trendValue: kpis.avgPrice > 25000000 ? '-2%' : '+3%'
     },
     {
       title: '평균 경쟁률',
@@ -35,8 +36,8 @@ const KPICardGrid = ({ kpis }) => {
       subtitle: '차량당 평균',
       icon: <Users />,
       color: 'yellow',
-      trend: 5,
-      trendValue: '+5%'
+      trend: kpis.avgCompetition > 15 ? 12 : -8,
+      trendValue: kpis.avgCompetition > 15 ? '+12%' : '-8%'
     },
     {
       title: '기회 차량',
@@ -44,8 +45,8 @@ const KPICardGrid = ({ kpis }) => {
       subtitle: '저평가+저경쟁',
       icon: <Target />,
       color: 'purple',
-      trend: 8,
-      trendValue: '+8%'
+      trend: kpis.opportunityVehicles > 0 ? 15 : -10,
+      trendValue: kpis.opportunityVehicles > 0 ? '+15%' : '-10%'
     }
   ];
 

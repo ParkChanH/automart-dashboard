@@ -15,9 +15,107 @@ const DashboardPage = ({
   onFilterChange, 
   totalCount 
 }) => {
-  const [sortBy, setSortBy] = useState('name');
-  const [sortOrder, setSortOrder] = useState('asc');
+  const [sortBy, setSortBy] = useState('winning_bid');
+  const [sortOrder, setSortOrder] = useState('desc');
   const [isMobileFilterOpen, setIsMobileFilterOpen] = useState(false);
+
+  // 정렬된 데이터 계산
+  const getSortedVehicles = () => {
+    if (!vehicles || vehicles.length === 0) return [];
+    
+    // 중복 데이터 제거 - 차량명과 번호판으로 고유 식별
+    const vehicleMap = new Map();
+    
+    vehicles.forEach(vehicle => {
+      const uniqueKey = `${vehicle.vehicle_name || vehicle.name || ''}_${vehicle.license_plate || vehicle.license || ''}`;
+      
+      if (!vehicleMap.has(uniqueKey)) {
+        vehicleMap.set(uniqueKey, vehicle);
+      } else {
+        // 중복 시 더 최신 데이터 유지 (winning_bid가 더 높거나 최신 데이터)
+        const existing = vehicleMap.get(uniqueKey);
+        const currentPrice = vehicle.winning_bid || vehicle.price || 0;
+        const existingPrice = existing.winning_bid || existing.price || 0;
+        
+        // 현재 데이터가 더 가치있으면 교체
+        if (currentPrice > existingPrice) {
+          vehicleMap.set(uniqueKey, vehicle);
+        }
+      }
+    });
+    
+    const uniqueVehicles = Array.from(vehicleMap.values());
+    
+    // 중복 제거 통계
+    const removedCount = vehicles.length - uniqueVehicles.length;
+    if (removedCount > 0) {
+      console.log(`🧹 중복 데이터 제거: ${vehicles.length}개 → ${uniqueVehicles.length}개 (${removedCount}개 제거)`);
+    }
+    
+    const sorted = [...uniqueVehicles].sort((a, b) => {
+      let aValue, bValue;
+      
+      switch (sortBy) {
+        case 'vehicle_name':
+          aValue = a.vehicle_name || a.name || '';
+          bValue = b.vehicle_name || b.name || '';
+          return sortOrder === 'asc' 
+            ? aValue.localeCompare(bValue, 'ko')
+            : bValue.localeCompare(aValue, 'ko');
+            
+        case 'organization_name':
+          aValue = a.organization_name || a.org || '';
+          bValue = b.organization_name || b.org || '';
+          return sortOrder === 'asc' 
+            ? aValue.localeCompare(bValue, 'ko')
+            : bValue.localeCompare(aValue, 'ko');
+            
+        case 'estimated_price':
+          aValue = a.estimated_price || 0;
+          bValue = b.estimated_price || 0;
+          return sortOrder === 'asc' ? aValue - bValue : bValue - aValue;
+          
+        case 'winning_bid':
+          aValue = a.winning_bid || a.price || 0;
+          bValue = b.winning_bid || b.price || 0;
+          return sortOrder === 'asc' ? aValue - bValue : bValue - aValue;
+          
+        case 'error_rate':
+          // 오차율 계산
+          aValue = a.estimated_price ? ((a.winning_bid - a.estimated_price) / a.estimated_price) * 100 : 0;
+          bValue = b.estimated_price ? ((b.winning_bid - b.estimated_price) / b.estimated_price) * 100 : 0;
+          return sortOrder === 'asc' ? aValue - bValue : bValue - aValue;
+          
+        case 'status':
+          // 상태 정렬: 오차율 기준으로 정렬 (고위험 > 주의 > 정상 > 기회)
+          aValue = a.estimated_price ? ((a.winning_bid - a.estimated_price) / a.estimated_price) * 100 : 0;
+          bValue = b.estimated_price ? ((b.winning_bid - b.estimated_price) / b.estimated_price) * 100 : 0;
+          return sortOrder === 'asc' ? aValue - bValue : bValue - aValue;
+          
+        case 'model_year':
+          aValue = a.model_year || 0;
+          bValue = b.model_year || 0;
+          return sortOrder === 'asc' ? aValue - bValue : bValue - aValue;
+          
+        case 'mileage':
+          aValue = a.mileage || 0;
+          bValue = b.mileage || 0;
+          return sortOrder === 'asc' ? aValue - bValue : bValue - aValue;
+          
+        case 'bid_count':
+          aValue = a.bid_count || a.bids || 0;
+          bValue = b.bid_count || b.bids || 0;
+          return sortOrder === 'asc' ? aValue - bValue : bValue - aValue;
+          
+        default:
+          return 0;
+      }
+    });
+    
+    return sorted;
+  };
+
+  const sortedVehicles = getSortedVehicles();
 
   const handleSort = (field) => {
     if (sortBy === field) {
@@ -148,10 +246,10 @@ const DashboardPage = ({
         {/* 차량 리스트 */}
         <div className="lg:col-span-3">
           <RecommendationSection
-            vehicles={vehicles}
+            vehicles={sortedVehicles}
             filters={filters}
             onRemove={handleFilterRemove}
-            totalCount={vehicles.length}
+            totalCount={sortedVehicles.length}
             sortBy={sortBy}
             sortOrder={sortOrder}
             onSort={handleSort}
@@ -161,7 +259,7 @@ const DashboardPage = ({
               onRemove={handleFilterRemove} 
             />
             <VehicleTable 
-              vehicles={vehicles}
+              vehicles={sortedVehicles}
               sortBy={sortBy}
               sortOrder={sortOrder}
               onSort={handleSort}

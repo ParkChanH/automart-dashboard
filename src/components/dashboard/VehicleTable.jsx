@@ -53,6 +53,7 @@ const VehicleTable = ({ vehicles, sortBy, sortOrder, onSort }) => {
         onSort={onSort}
         visibleColumns={visibleColumns}
         onToggleColumns={handleColumnToggle}
+        isModalOpen={!!selectedVehicle}
       />
 
       {/* 상세 패널 */}

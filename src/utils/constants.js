@@ -10,29 +10,29 @@ export const STATUS_CONFIG = {
   HIGH_RISK: { 
     label: '고위험', 
     color: 'red', 
-    bgColor: 'bg-red-100', 
-    textColor: 'text-red-700',
+    bgColor: 'bg-red-50', 
+    textColor: 'text-red-600',
     icon: '⚠️' 
   },
   CAUTION: { 
     label: '주의', 
     color: 'yellow', 
-    bgColor: 'bg-yellow-100', 
-    textColor: 'text-yellow-700',
+    bgColor: 'bg-yellow-50', 
+    textColor: 'text-yellow-600',
     icon: '⚡' 
   },
   NORMAL: { 
     label: '정상', 
     color: 'green', 
-    bgColor: 'bg-green-100', 
-    textColor: 'text-green-700',
+    bgColor: 'bg-green-50', 
+    textColor: 'text-green-600',
     icon: '✅' 
   },
   OPPORTUNITY: { 
     label: '기회', 
     color: 'blue', 
-    bgColor: 'bg-blue-100', 
-    textColor: 'text-blue-700',
+    bgColor: 'bg-blue-50', 
+    textColor: 'text-blue-600',
     icon: '🎯' 
   }
 };
@@ -46,7 +46,7 @@ export const TABLE_COLUMNS = {
     { key: 'estimated_price', label: '모델 기준가', sortable: true, align: 'right' },
     { key: 'winning_bid', label: '실제 낙찰가', sortable: true, align: 'right' },
     { key: 'error_rate', label: '오차율', sortable: true, align: 'right' },
-    { key: 'status', label: '상태', sortable: false, align: 'center' }
+    { key: 'status', label: '상태', sortable: true, align: 'center' }
   ],
   // 보조 컬럼 (토글 가능)
   AUXILIARY: [

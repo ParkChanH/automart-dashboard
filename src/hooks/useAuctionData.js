@@ -130,11 +130,22 @@ const useAuctionData = () => {
       };
     }
 
-    const avgPrice = vehicles.reduce((sum, v) => sum + v.price, 0) / vehicles.length;
-    const sortedPrices = vehicles.map(v => v.price).sort((a, b) => a - b);
-    const medianPrice = sortedPrices[Math.floor(sortedPrices.length / 2)];
-    const avgCompetition = vehicles.reduce((sum, v) => sum + v.bids, 0) / vehicles.length;
-    const opportunityVehicles = vehicles.filter(v => v.market_comparison < -5 && v.bids < 10).length;
+    // 유효한 데이터만 필터링
+    const validVehicles = vehicles.filter(v => v.price > 0);
+    const avgPrice = validVehicles.length > 0 ? validVehicles.reduce((sum, v) => sum + v.price, 0) / validVehicles.length : 0;
+    
+    const sortedPrices = validVehicles.map(v => v.price).sort((a, b) => a - b);
+    const medianPrice = sortedPrices.length > 0 ? sortedPrices[Math.floor(sortedPrices.length / 2)] : 0;
+    
+    // 경쟁률 계산 (유효한 입찰수만)
+    const validBidVehicles = vehicles.filter(v => v.bids > 0);
+    const avgCompetition = validBidVehicles.length > 0 ? validBidVehicles.reduce((sum, v) => sum + v.bids, 0) / validBidVehicles.length : 0;
+    
+    // 기회 차량: 저평가(-5% 이하) + 저경쟁(5건 이하)
+    const opportunityVehicles = vehicles.filter(v => {
+      const errorRate = v.estimated_price > 0 ? ((v.price - v.estimated_price) / v.estimated_price) * 100 : 0;
+      return errorRate <= -5 && v.bids <= 5;
+    }).length;
 
     return {
       totalVehicles: vehicles.length,
